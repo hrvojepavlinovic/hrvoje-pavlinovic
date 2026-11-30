@@ -1,14 +1,12 @@
 {
   "name": "Hrvoje Pavlinovic",
   "title": "Hrvoje Pavlinović",
-  "heroStat": "Software engineer in Split, Croatia · 13+ years in software",
   "avatar": {
     "src": "/pfptbs-avatar.png",
     "alt": "Hrvoje Pavlinovic"
   },
   "heroParagraphs": [
-    "At {{TILT_URL}}, I work on what happens after someone wins a live auction, from taking the payment to getting the parcel to the buyer.",
-    "I founded HILLS Lab here in Split. I film local matches for PLAYGRND, our football app. Our other project, Memoato, is how I know how many pull-ups I've done this year."
+    "I want to build things that give my family more freedom. I don't want my kids to remember me as someone who was always almost done with work."
   ],
   "socialLinks": [
     {
@@ -59,8 +57,8 @@
   "selectedWork": [
     {
       "name": "PLAYGRND",
-      "description": "Find a fixture, check who scored or look up a season you played in years ago.",
-      "detail": "Local football leagues and tournaments",
+      "description": "Schedules, results and player histories for local leagues. PLAYGRND started with football and now covers basketball too.",
+      "detail": "Football and basketball",
       "href": "/projects/playgrnd",
       "image": "/projects/playgrnd-home-20261016.webp",
       "imageAlt": "PLAYGRND football competitions, match results and player statistics",
@@ -69,8 +67,8 @@
     },
     {
       "name": "Memoato",
-      "description": "I can write down a workout in my own words and find it again later, right down to the original note.",
-      "detail": "Notes, training logs and personal history",
+      "description": "Memoato lets me keep a record of my day from a conversation I'm already having. My assistant saves the details through MCP, so I don't have to open a separate app.",
+      "detail": "Personal memory · MCP",
       "href": "/projects/memoato",
       "image": "/projects/memoato-home-20261016.webp",
       "imageAlt": "Memoato homepage showing natural-language capture and remembered details",

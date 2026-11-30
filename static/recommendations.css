@@ -1,0 +1,83 @@
+.recommendations-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.4rem;
+}
+#references .recommendations-grid {
+  margin-top: 2rem;
+}
+figure.recommendation {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  padding: clamp(1.25rem, 2.5vw, 2rem);
+  background: color-mix(in srgb, var(--ink) 2%, transparent);
+}
+.recommendation-brand {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  height: 44px;
+}
+.recommendation-brand img {
+  width: 7.25rem;
+  height: 1.75rem;
+  object-fit: contain;
+  object-position: left center;
+}
+.recommendation-brand img[src*="profico.svg"] {
+  filter: brightness(0);
+}
+.dark .recommendation-brand img[src*=".svg"] {
+  filter: brightness(0) invert(1);
+}
+.recommendation blockquote p {
+  margin: 0;
+  color: var(--ink);
+  font-size: 1.125rem;
+  line-height: 1.55;
+}
+.recommendation figcaption {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+.recommendation-portrait {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex: none;
+}
+.recommendation-author {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 1.0625rem;
+  font-weight: 650;
+  color: var(--ink);
+}
+.recommendation-author svg {
+  width: 0.875rem;
+  height: 0.875rem;
+}
+.recommendation-author:hover {
+  text-decoration: underline;
+}
+.recommendation figcaption p {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: 0.9375rem;
+  line-height: 1.35;
+}
+@media (max-width: 700px) {
+  .recommendations-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

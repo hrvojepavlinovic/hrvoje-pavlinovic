@@ -31,7 +31,7 @@
     ]
   },
   "professionalSummary": {
-    "description": "I work on the backend for live auctions, payments and shipping at Tilt, using PostgreSQL, event-driven services and AWS. Earlier in my career I built systems for vehicle telemetry and over-the-air updates at Rimac. I also founded HILLS Lab in Split, where I develop PLAYGRND and Memoato alongside client work."
+    "description": "I work on the backend for live auctions, payments and shipping at Tilt, using PostgreSQL, event-driven services and AWS. Earlier in my career I built systems for vehicle telemetry and over-the-air updates at Rimac. I also founded HILLS Lab in Split, where I work on PLAYGRND alongside client projects."
   },
   "skills": {
     "coreExpertise": [
@@ -296,7 +296,7 @@
     {
       "name": "PLAYGRND",
       "url": "https://playgrnd.app",
-      "description": "Local football platform connecting competition management, player profiles, community features and pick-up games, with Social Studio content tools and WhatsApp onboarding.",
+      "description": "Competition management and player histories for local football and basketball, with Social Studio content tools and WhatsApp onboarding.",
       "technologies": [
         "Go",
         "Postgres",
@@ -309,7 +309,7 @@
     {
       "name": "Memoato",
       "url": "https://memoato.com",
-      "description": "Personal memory and life tracking platform with natural-language capture, automated categorization, searchable history, and insight dashboards.",
+      "description": "Personal memory connected to AI assistants through MCP. It saves details from everyday conversations without a separate logging routine.",
       "technologies": [
         "Wasp",
         "Postgres",
@@ -375,7 +375,9 @@
       "person": "Ivica Vidovic",
       "title": "Senior Software Engineering Manager, Head of UDM Operations at Ericsson Nikola Tesla; currently board member at Abysalto",
       "url": "https://www.linkedin.com/in/ivica-vidovic/",
-      "quote": "Hrvoje stood out early in his career because he was always eager to learn, challenge the status quo, and take on responsibilities beyond his role. His curiosity, initiative, and drive to improve things made it clear that he had the potential to grow into a strong engineering leader."
+      "quote": "Hrvoje stood out early in his career because he was always eager to learn, challenge the status quo, and take on responsibilities beyond his role. His curiosity, initiative, and drive to improve things made it clear that he had the potential to grow into a strong engineering leader.",
+      "portrait": "/recommendations/ivica.webp",
+      "logo": "/recommendations/ericsson-nikola-tesla.svg"
     },
     {
       "company": "Profico",
@@ -383,7 +385,9 @@
       "person": "Ante Matijaca",
       "title": "Co-founder of Profico",
       "url": "https://www.linkedin.com/in/antematijaca/",
-      "quote": "During his time at Profico, Hrvoje proved to be someone we could truly rely on. He was not afraid to take responsibility, step outside his comfort zone, and push new initiatives that helped move things forward."
+      "quote": "During his time at Profico, Hrvoje proved to be someone we could truly rely on. He was not afraid to take responsibility, step outside his comfort zone, and push new initiatives that helped move things forward.",
+      "portrait": "/recommendations/ante.webp",
+      "logo": "/recommendations/profico.svg"
     },
     {
       "company": "Rimac Automobili",
@@ -391,7 +395,9 @@
       "person": "Denis Grahovac",
       "title": "Engineering Manager at Rimac then; now Director of Software Engineering at Toming",
       "url": "https://www.linkedin.com/in/denis-grahovac/",
-      "quote": "I had the pleasure of working with Hrvoje at Rimac, where he served as a Senior Backend Engineer within the department I was leading, building telemetry & over-the-air update systems for hypercars. He's an exceptionally capable engineer who consistently delivered outstanding results in a technically highly challenging domain. His code was built to last, much of it kept running reliably long after he moved on. Reliable as a colleague and a genuine pleasure to work with."
+      "quote": "I had the pleasure of working with Hrvoje at Rimac, where he served as a Senior Backend Engineer within the department I was leading, building telemetry & over-the-air update systems for hypercars. He's an exceptionally capable engineer who consistently delivered outstanding results in a technically highly challenging domain. His code was built to last, much of it kept running reliably long after he moved on. Reliable as a colleague and a genuine pleasure to work with.",
+      "portrait": "/recommendations/denis.webp",
+      "logo": "/recommendations/rimac.svg"
     },
     {
       "company": "Povio",
@@ -399,7 +405,9 @@
       "person": "Goran Mladenovic",
       "title": "Head of Freelance at Povio",
       "url": "https://www.linkedin.com/in/goran-mladenovic/",
-      "quote": "Hrvoje is a pleasure to work with, open, professional, and transparent in his communication, and someone who reliably delivered on every agreed scope."
+      "quote": "Hrvoje is a pleasure to work with, open, professional, and transparent in his communication, and someone who reliably delivered on every agreed scope.",
+      "portrait": "/recommendations/goran.webp",
+      "logo": "/recommendations/povio.svg"
     },
     {
       "company": "ReneVerse",
@@ -407,7 +415,9 @@
       "person": "Vladan Petrovic",
       "title": "CTO at ReneVerse; currently Software Architect at Incode",
       "url": "https://www.linkedin.com/in/vladanpetrovic/",
-      "quote": "Hrvoje is a top-tier software engineer who makes a next-level impact. At ReneVerse, he was key to developing our core Web2 and Web3 services, most notably architecting a sophisticated ad engagement data system on AWS that powered our real-time targeting. His mastery of serverless, GraphQL, and blockchain integration is matched by his excellent problem-solving and communication skills. He is also a proactive collaborator and a natural mentor who elevates the entire team. Any team would be lucky to have him."
+      "quote": "Hrvoje is a top-tier software engineer who makes a next-level impact. At ReneVerse, he was key to developing our core Web2 and Web3 services, most notably architecting a sophisticated ad engagement data system on AWS that powered our real-time targeting. His mastery of serverless, GraphQL, and blockchain integration is matched by his excellent problem-solving and communication skills. He is also a proactive collaborator and a natural mentor who elevates the entire team. Any team would be lucky to have him.",
+      "portrait": "/recommendations/vladan.webp",
+      "logo": "/recommendations/reneverse-wordmark.jpg"
     },
     {
       "company": "Tilt",
@@ -415,7 +425,9 @@
       "person": "Abhi",
       "title": "CEO at Tilt",
       "url": "https://www.linkedin.com/in/abhinavant",
-      "quote": "I have been personally messaged various times about the quality and speed of Hrvoje's work across several projects. Everyone is happy having him onboard."
+      "quote": "I have been personally messaged various times about the quality and speed of Hrvoje's work across several projects. Everyone is happy having him onboard.",
+      "portrait": "/recommendations/abhi.webp",
+      "logo": "/recommendations/tilt.svg"
     }
   ],
   "education": [

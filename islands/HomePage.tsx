@@ -1,3 +1,4 @@
+import Recommendation from "../components/Recommendation.tsx";
 import { trackEvent } from "../utils/track.ts";
 import { renderTemplateWithComponents } from "../utils/contentTokens.tsx";
 import { HomeData } from "../types/home.ts";
@@ -97,7 +98,6 @@ export default function HomePage({
                 <span key={line}>{`${line} `}</span>
               ))}
             </h1>
-            <p class="home-experience">{data.heroStat}</p>
             <div class="home-intro-description">
               {data.heroParagraphs.map((paragraph) => (
                 <p key={paragraph}>{renderTemplateWithComponents(paragraph)}</p>
@@ -164,7 +164,6 @@ export default function HomePage({
           <div class="home-section-heading">
             <div>
               <h2 id="home-work-title">My own projects</h2>
-              <p>Two apps I use myself.</p>
             </div>
             <a
               class="home-link"
@@ -217,47 +216,15 @@ export default function HomePage({
           <div class="home-section-heading">
             <div>
               <h2 id="home-recommendations-title">People I’ve worked with.</h2>
-              <p>Recommendations from engineering leaders and founders.</p>
             </div>
           </div>
-          <div class="home-reference-grid">
-            {orderedReferences.map((reference, index) => (
-              <figure
+          <div class="recommendations-grid">
+            {orderedReferences.map((reference) => (
+              <Recommendation
                 key={reference.company}
-                class={index < 2
-                  ? "home-reference home-reference-featured"
-                  : "home-reference"}
-              >
-                <blockquote>
-                  <p>{reference.quote}</p>
-                </blockquote>
-                <figcaption>
-                  <a
-                    class="home-reference-person"
-                    href={reference.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={() =>
-                      handleTrackedLink(`recommendation-${reference.person}`)}
-                  >
-                    {reference.person}
-                    <Arrow diagonal />
-                  </a>
-                  <p>{reference.title}</p>
-                  <a
-                    class="home-reference-company"
-                    href={reference.companyUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={() =>
-                      handleTrackedLink(
-                        `recommendation-company-${reference.company}`,
-                      )}
-                  >
-                    {reference.company}
-                  </a>
-                </figcaption>
-              </figure>
+                reference={reference}
+                onTrack={handleTrackedLink}
+              />
             ))}
           </div>
         </section>
@@ -269,7 +236,7 @@ export default function HomePage({
           <div class="home-section-heading">
             <div>
               <h2 id="home-writing-title">From my notebook</h2>
-              <p>What I’ve been filming, testing and thinking about.</p>
+              <p>Software, family and local sport.</p>
             </div>
             <a
               class="home-link"

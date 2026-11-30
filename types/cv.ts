@@ -56,6 +56,8 @@ export interface Project {
 }
 
 export interface Reference {
+  portrait: string;
+  logo: string;
   company: string;
   companyUrl: string;
   person: string;

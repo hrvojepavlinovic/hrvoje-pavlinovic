@@ -6,7 +6,8 @@ export default function CV() {
   return (
     <>
       <Head>
-        <link rel="stylesheet" href="/profile-20261016-v2.css" />
+        <link rel="stylesheet" href="/profile-20261016-v2.css?v=20261130" />
+        <link rel="stylesheet" href="/recommendations.css" />
         <link
           rel="preload"
           href="/fonts/source-sans-3-latin-wght-normal.woff2"

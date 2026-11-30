@@ -1,11 +1,11 @@
 {
-  "description": "The football software and notebook I build at HILLS Lab, a game you can play in your browser, and a few older experiments.",
+  "description": "My projects from HILLS Lab, including PLAYGRND for local football and basketball, and Memoato for personal memory.",
   "projects": [
     {
       "id": "playgrnd",
       "name": "PLAYGRND",
       "url": "https://playgrnd.app",
-      "description": "Fixtures, match sheets and season records for local football leagues.",
+      "description": "Fixtures, results and player histories for local leagues. Football is our main sport, and PLAYGRND now covers basketball too.",
       "image": "/projects/playgrnd-mark.png",
       "imageAlt": "PLAYGRND brand mark",
       "highlights": [
@@ -26,14 +26,14 @@
       "accent": "orange",
       "caseStudy": {
         "eyebrow": "Founder-built product case study",
-        "intro": "I play local football and film matches. With PLAYGRND, I also get to keep the record of a season, from the fixture list to who scored in the final.",
+        "intro": "I play football and care about what gets remembered after a season ends. With PLAYGRND, players can look up old results and their own record across teams. The project grew out of local football and now includes basketball.",
         "role": "Founder · product, engineering and operations",
         "period": "2025 - Present",
         "stage": "Live product, active development",
         "challenge": "A result might be on a league website, a team sheet on paper and a correction in a WhatsApp chat. I want someone looking up a match years later to be able to trace the result back to the record it came from.",
         "productLoop": [
           "Organisers run leagues and tournaments, manage teams, schedules, match sheets and results.",
-          "Players build a football identity across teams and seasons, claim their profiles and keep their statistics.",
+          "Players claim their profiles and keep their playing history across teams and seasons.",
           "Regular groups organise pick-up games, collect availability and find players for open spots.",
           "The community follows people and competitions, discusses matches and shares activity. Social Studio turns the same football data into shareable content."
         ],
@@ -87,7 +87,7 @@
           "WhatsApp sign-in, profile claims and reviewed changes to official records",
           "A Go/PostgreSQL backend, Redis read snapshots and production tooling for releases, health checks and backups"
         ],
-        "next": "I film matches with a BALLR camera and have been testing how to follow the play and link a goal to the right moment in the footage. I would like players to be able to find their own highlights. Live score and scorer overlays are a longer-term idea.",
+        "next": "When an organiser changes a result, the table and player records need to agree with it. Keeping the original match record lets us check both.",
         "related": [
           {
             "label": "The product pitch",
@@ -106,14 +106,14 @@
             "href": "/blog/playgrnd-cache-query-optimization"
           }
         ],
-        "loopTitle": "Playing, organising and following football.",
+        "loopTitle": "Running a league and following a season",
         "founderWork": {
           "title": "My part in PLAYGRND",
-          "intro": "I run HILLS Lab, a studio of four. On PLAYGRND my work ranges from writing code with AI tools to setting up a camera at the pitch and helping organisers after a match.",
+          "intro": "I run HILLS Lab, a studio of four. On PLAYGRND I write code, help organisers with their leagues and look after the business.",
           "areas": [
             {
               "title": "On the ground",
-              "text": "I play football, attend local matches and film games. I get to see how people use PLAYGRND when they have a match to run."
+              "text": "I play football and talk to the people running local competitions. They know when a fixture has moved or a player has been credited with the wrong goal."
             },
             {
               "title": "Organisers and user support",
@@ -129,11 +129,11 @@
             }
           ]
         },
-        "nextTitle": "Next: video and matchday coverage."
+        "nextTitle": "Keeping the record straight"
       },
       "statusLabel": "Live · active development",
       "kind": "product",
-      "contribution": "I write code, help organisers bring their leagues online and film matches. I also look after the budget and the business side of PLAYGRND.",
+      "contribution": "I develop PLAYGRND, help organisers get their leagues online and look after the budget.",
       "screenshot": {
         "src": "/projects/playgrnd-desktop-20261014-2880.webp",
         "alt": "PLAYGRND homepage with competitions, the community feed and player statistics",
@@ -147,7 +147,7 @@
       "id": "memoato",
       "name": "Memoato",
       "url": "https://memoato.com",
-      "description": "A notebook you can search in your own words, with the original entry behind each result.",
+      "description": "A personal memory that picks up details from the conversations you already have with your AI assistant.",
       "highlights": [
         "Original notes saved before structured facts are extracted",
         "Reviewable details and corrections linked back to the source",
@@ -164,10 +164,10 @@
       "accent": "emerald",
       "caseStudy": {
         "eyebrow": "Personal software case study",
-        "intro": "I use Memoato to keep track of things like training. I can write a set of pull-ups the way I'd say it, then look up my total later. If Memoato reads the note wrong, I can correct it and still see what I wrote.",
+        "intro": "I wanted to keep a record of everyday life without keeping up with another app. Through MCP, my assistant can save something I mention in a conversation. Memoato keeps my original words so I can look it up later.",
         "role": "Founder and hands-on engineer",
         "period": "2025 - Present",
-        "stage": "Live product, active development",
+        "stage": "Live · development paused",
         "challenge": "Most tracking tools make the user choose a category, form, unit, and exact structure before recording anything. That friction is especially expensive on busy days, which are often the days worth remembering. Memoato has to accept imperfect input quickly while keeping the raw record, derived facts, privacy choices, and later corrections understandable.",
         "productLoop": [
           "Capture a short natural-language note from the web app, an MCP client, or another trusted integration.",
@@ -222,7 +222,7 @@
           "Scoped API keys and MCP ingestion for low-friction logging from trusted tools",
           "Authentication, PWA support and a self-hosted production deployment"
         ],
-        "next": "The next step is to make recall as useful as capture: improve correction flows, alias memory, provenance for derived facts, and summaries that help without pretending the system knows more than the underlying entries support.",
+        "next": "Memoato is live. I'm not actively developing it at the moment.",
         "related": [
           {
             "label": "What reliable context actually requires",
@@ -233,11 +233,12 @@
             "href": "https://github.com/hrvojepavlinovic/trustworthy-agent-memory"
           }
         ],
-        "loopTitle": "Capture, review and return to the source."
+        "loopTitle": "Capture, review and return to the source.",
+        "nextTitle": "Project status"
       },
-      "statusLabel": "Live · early product",
+      "statusLabel": "Live · development paused",
       "kind": "product",
-      "contribution": "I built the way Memoato saves a note, picks out details and lets you correct them later.",
+      "contribution": "I built an MCP connection so my assistant can save a note about my day without sending me to another app.",
       "screenshot": {
         "src": "/projects/memoato-20261016.webp",
         "alt": "Memoato public homepage showing a preserved note and the context remembered from it",

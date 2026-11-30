@@ -98,9 +98,8 @@ export default function BlogPage({ data }: PageProps<BlogPageData>) {
           <header class="blog-index-intro">
             <h1>Field notes.</h1>
             <p>
-              I write about what I'm working on, from filming a football match
-              to running apps on a single server. Occasionally I write about
-              family, money and life in Split.
+              I write about software, local sport and finding time for the
+              people I build things for.
             </p>
             <form class="blog-search" method="get" action="/blog" role="search">
               <label for="note-search">Find a note</label>

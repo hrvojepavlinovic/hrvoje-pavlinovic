@@ -425,43 +425,6 @@
   margin-top: 1rem !important;
   color: var(--ink-muted);
 }
-.cv-references {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: start;
-  gap: 2.5rem 3rem;
-  margin-top: 2.5rem;
-}
-.cv-references figure {
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--line);
-}
-.cv-references blockquote {
-  font-size: 1.1875rem;
-  line-height: 1.65;
-}
-.cv-references figcaption {
-  margin-top: 1.5rem;
-  font-size: 1rem;
-  color: var(--ink-muted);
-}
-.cv-references figcaption > a:first-child {
-  display: inline-flex;
-  gap: 0.5rem;
-  align-items: center;
-  color: var(--ink);
-  font-weight: 600;
-}
-.cv-references figcaption p {
-  font-size: 0.9375rem;
-  margin-top: 0.25rem;
-}
-.cv-reference-company {
-  color: var(--profile-accent);
-  display: inline-flex;
-  align-items: center;
-  min-height: 2.75rem;
-}
 @media (max-width: 740px) {
   .profile-content {
     padding-inline: 1.5rem;
@@ -523,9 +486,5 @@
   .profile-definition > div {
     grid-template-columns: minmax(0, 1fr);
     gap: 0.35rem;
-  }
-  .cv-references {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 2rem;
   }
 }

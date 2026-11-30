@@ -73,22 +73,14 @@
 .home-intro h1 span {
   display: block;
 }
-.home-intro h1 span:first-child {
-  margin-bottom: 0.2em;
-}
 .home-portrait {
   width: 12rem;
   height: 12rem;
   margin-top: 0.3rem;
 }
-.home-experience {
-  margin-top: 1.5rem !important;
-  color: var(--ink-muted);
-  font-size: 1.125rem;
-}
 .home-intro-description {
-  max-width: 61ch;
-  margin-top: 1.75rem;
+  max-width: 48ch;
+  margin-top: 0.75rem;
 }
 .home-intro-description p + p {
   margin-top: 0.75rem;
@@ -221,60 +213,6 @@
   color: var(--ink-muted);
   font-size: 0.9375rem;
 }
-.home-reference-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  column-gap: 3.5rem;
-  row-gap: 2.5rem;
-}
-.home-reference {
-  min-width: 0;
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--line);
-}
-.home-reference blockquote p {
-  font-size: 1.1875rem;
-  line-height: 1.65;
-}
-.home-reference-featured blockquote p {
-  font-size: 1.375rem;
-  line-height: 1.5;
-  letter-spacing: -0.01em;
-}
-.home-reference figcaption {
-  margin-top: 1.5rem;
-}
-.home-reference-person {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  min-height: 2.75rem;
-  font-size: 1.0625rem;
-  font-weight: 650;
-}
-.home-reference-person svg {
-  width: 15px;
-  height: 15px;
-}
-.home-reference-person:hover {
-  color: var(--home-accent);
-}
-.home-reference figcaption p {
-  color: var(--ink-muted);
-  font-size: 0.9375rem;
-  line-height: 1.5;
-}
-.home-reference-company {
-  display: inline-flex;
-  align-items: center;
-  min-height: 2.75rem;
-  color: var(--home-accent);
-  font-size: 0.9375rem;
-  font-weight: 600;
-}
-.home-reference-company:hover {
-  text-decoration: underline;
-}
 .home-article-list article {
   display: grid;
   grid-template-columns: 10rem minmax(0, 1fr);
@@ -405,9 +343,6 @@
     width: 8rem;
     height: 8rem;
   }
-  .home-reference-grid {
-    column-gap: 2rem;
-  }
 }
 @media (max-width: 680px) {
   .home-content {
@@ -429,12 +364,8 @@
     font-size: clamp(2.5rem, 10vw, 3.25rem);
     line-height: 1.06;
   }
-  .home-experience {
-    margin-top: 1rem !important;
-    font-size: 1rem;
-  }
   .home-intro-description {
-    margin-top: 1.25rem;
+    margin-top: 0.625rem;
     font-size: 1.125rem;
   }
   .home-actions {
@@ -455,7 +386,7 @@
   .home-section-heading p {
     font-size: 1.0625rem;
   }
-  :is(.home-project-grid, .home-reference-grid, .home-personal) {
+  :is(.home-project-grid, .home-personal) {
     grid-template-columns: minmax(0, 1fr);
     gap: 2rem;
   }
@@ -464,18 +395,6 @@
   }
   .home-project-grid p {
     font-size: 1.125rem;
-  }
-  .home-reference {
-    padding-top: 1.25rem;
-  }
-  .home-reference-featured blockquote p {
-    font-size: 1.25rem;
-  }
-  .home-reference blockquote p {
-    line-height: 1.6;
-  }
-  .home-reference figcaption {
-    margin-top: 0.75rem;
   }
   .home-article-list article {
     grid-template-columns: minmax(0, 1fr);

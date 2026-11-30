@@ -67,7 +67,8 @@ export default function Home({ data }: PageProps<HomeRouteData>) {
         {/* Primary Meta Tags */}
         <title>Hrvoje Pavlinovic</title>
         <meta name="title" content="Hrvoje Pavlinovic" />
-        <link rel="stylesheet" href="/home-20261016.css" />
+        <link rel="stylesheet" href="/home-20261016.css?v=20261130" />
+        <link rel="stylesheet" href="/recommendations.css" />
         <link
           rel="preload"
           href="/fonts/source-sans-3-latin-wght-normal.woff2"
@@ -77,7 +78,7 @@ export default function Home({ data }: PageProps<HomeRouteData>) {
         />
         <meta
           name="description"
-          content="Hrvoje Pavlinović is a software engineer in Split, founder of HILLS Lab and a developer of PLAYGRND and Memoato. He works on live auctions at Tilt."
+          content="Personal notes and projects from Hrvoje Pavlinović in Split, on family, software and local sport."
         />
         <meta
           name="keywords"
@@ -93,7 +94,7 @@ export default function Home({ data }: PageProps<HomeRouteData>) {
         <meta property="og:title" content="Hrvoje Pavlinovic" />
         <meta
           property="og:description"
-          content="Hrvoje Pavlinović is a software engineer in Split, founder of HILLS Lab and a developer of PLAYGRND and Memoato. He works on live auctions at Tilt."
+          content="Personal notes and projects from Hrvoje Pavlinović in Split, on family, software and local sport."
         />
 
         <meta property="og:site_name" content="Hrvoje Pavlinovic" />
@@ -108,7 +109,7 @@ export default function Home({ data }: PageProps<HomeRouteData>) {
         <meta name="twitter:title" content="Hrvoje Pavlinovic" />
         <meta
           name="twitter:description"
-          content="Hrvoje Pavlinović is a software engineer in Split, founder of HILLS Lab and a developer of PLAYGRND and Memoato. He works on live auctions at Tilt."
+          content="Personal notes and projects from Hrvoje Pavlinović in Split, on family, software and local sport."
         />
 
         {/* Canonical URL */}
@@ -125,7 +126,7 @@ export default function Home({ data }: PageProps<HomeRouteData>) {
               "name": "Hrvoje Pavlinovic",
               "alternateName": "@0xhp10",
               "description":
-                "Hrvoje Pavlinović is a software engineer in Split, founder of HILLS Lab and a developer of PLAYGRND and Memoato. He works on live auctions at Tilt.",
+                "Personal notes and projects from Hrvoje Pavlinović in Split, on family, software and local sport.",
               "image": "https://hrvoje.pavlinovic.com/pfptbs.png",
               "url": "https://hrvoje.pavlinovic.com",
               "sameAs": [

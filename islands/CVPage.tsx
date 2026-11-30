@@ -1,3 +1,4 @@
+import Recommendation from "../components/Recommendation.tsx";
 import cvData from "../data/cv.json" with { type: "json" };
 import type { CVData } from "../types/cv.ts";
 import ProjectArrow from "../components/ProjectArrow.tsx";
@@ -188,33 +189,9 @@ export default function CVPage() {
           <p class="profile-section-note">
             In the words of people I’ve worked with.
           </p>
-          <div class="cv-references">
+          <div class="recommendations-grid">
             {references.map((reference) => (
-              <figure key={`${reference.company}-${reference.person}`}>
-                <blockquote>
-                  <p>{reference.quote}</p>
-                </blockquote>
-                <figcaption>
-                  <a
-                    href={reference.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`${reference.person} on LinkedIn`}
-                  >
-                    {reference.person}
-                    <ProjectArrow diagonal />
-                  </a>
-                  <p>{reference.title}</p>
-                  <a
-                    class="cv-reference-company"
-                    href={reference.companyUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    {reference.company}
-                  </a>
-                </figcaption>
-              </figure>
+              <Recommendation key={reference.company} reference={reference} />
             ))}
           </div>
         </section>
