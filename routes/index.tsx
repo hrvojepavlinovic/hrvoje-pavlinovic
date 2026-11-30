@@ -77,7 +77,7 @@ export default function Home({ data }: PageProps<HomeRouteData>) {
         />
         <meta
           name="description"
-          content="Hrvoje Pavlinovic is a senior backend engineer building reliable production systems for live commerce, payments, logistics, and product-heavy teams."
+          content="Hrvoje Pavlinović is a software engineer in Split, founder of HILLS Lab and a developer of PLAYGRND and Memoato. He works on live auctions at Tilt."
         />
         <meta
           name="keywords"
@@ -93,7 +93,7 @@ export default function Home({ data }: PageProps<HomeRouteData>) {
         <meta property="og:title" content="Hrvoje Pavlinovic" />
         <meta
           property="og:description"
-          content="Senior backend engineer building reliable systems for real businesses."
+          content="Hrvoje Pavlinović is a software engineer in Split, founder of HILLS Lab and a developer of PLAYGRND and Memoato. He works on live auctions at Tilt."
         />
 
         <meta property="og:site_name" content="Hrvoje Pavlinovic" />
@@ -108,7 +108,7 @@ export default function Home({ data }: PageProps<HomeRouteData>) {
         <meta name="twitter:title" content="Hrvoje Pavlinovic" />
         <meta
           name="twitter:description"
-          content="Senior backend engineer building reliable systems for real businesses."
+          content="Hrvoje Pavlinović is a software engineer in Split, founder of HILLS Lab and a developer of PLAYGRND and Memoato. He works on live auctions at Tilt."
         />
 
         {/* Canonical URL */}
@@ -125,7 +125,7 @@ export default function Home({ data }: PageProps<HomeRouteData>) {
               "name": "Hrvoje Pavlinovic",
               "alternateName": "@0xhp10",
               "description":
-                "Senior backend engineer building reliable production systems for live commerce, payments, logistics, and product-heavy teams.",
+                "Hrvoje Pavlinović is a software engineer in Split, founder of HILLS Lab and a developer of PLAYGRND and Memoato. He works on live auctions at Tilt.",
               "image": "https://hrvoje.pavlinovic.com/pfptbs.png",
               "url": "https://hrvoje.pavlinovic.com",
               "sameAs": [

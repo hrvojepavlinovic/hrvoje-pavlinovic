@@ -218,7 +218,7 @@ export default function AboutPage({ data, memoatoStats }: AboutPageProps) {
           </ul>
         </section>
         <footer class="profile-close">
-          <p>More from the work itself.</p>
+          <p>I write about these projects as I go.</p>
           <a
             href="/blog"
             class="profile-link"

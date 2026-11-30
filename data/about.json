@@ -1,43 +1,43 @@
 {
   "pageTitle": "About me",
   "intro": {
-    "heading": "Building reliable backend systems for complex products",
-    "summary": "I’m Hrvoje, an engineer and founder in Split, Croatia.",
+    "heading": "How I got into software",
+    "summary": "I started freelancing while I was studying computer science in Split.",
     "paragraphs": [
-      "I’ve spent more than 13 years building software across automotive, healthcare, media and commerce. I like getting close to a problem, understanding the people around it and seeing the work through to production.",
-      "These days I work on Tilt’s backend and build my own products through HILLS Lab. I use AI every day for research, implementation and operations, with the same responsibility for the result."
+      "By the time I graduated from FESB, I'd spent more than 3,000 hours building web and mobile apps for clients. Later, at Rimac, my code had a very different job. It helped engineers read data from cars and send software updates back to them.",
+      "These days I work on live auctions at Tilt and run HILLS Lab. I use AI most days to read code, try out an idea or investigate a problem. I still like to see the change work for the person who asked for it."
     ]
   },
   "work": {
-    "heading": "Work, today.",
-    "description": "At Tilt, I work on the backend behind livestream commerce: auctions, payments, shipping and the systems connecting them.",
+    "heading": "What I work on now",
+    "description": "A seller on Tilt can take bids during a livestream. I work on the services that settle the auction, take payment and arrange shipping.",
     "capabilityAreas": [
       {
-        "title": "Understand the problem first",
-        "intro": "Read the code, talk with the team and make the scope clear before committing to a solution.",
+        "title": "Where I start",
+        "intro": "I ask someone to show me the part that slows them down. Seeing the steps they actually take tells me more than a feature request.",
         "points": []
       },
       {
-        "title": "Stay with the change",
-        "intro": "Design, implementation, debugging and release are connected. I care about how the system behaves after it ships.",
+        "title": "What I look for",
+        "intro": "I like finding a step we can remove or a service we can stop paying for. Sometimes the fix is already in the tools the team uses.",
         "points": []
       },
       {
-        "title": "Leave useful context",
-        "intro": "Explain the decisions, document the awkward parts and help the next person pick up the work.",
+        "title": "After a release",
+        "intro": "I run through the same task again and check what happened in production. A passing test only answers part of the question.",
         "points": []
       }
     ],
     "highlightedWork": [
       {
         "name": "HILLS Lab",
-        "summary": "The four-person engineering studio I founded. We build our own products and help other software teams with backend engineering and delivery.",
+        "summary": "I founded this four-person studio in Split. We develop our own apps and work with other teams on theirs.",
         "href": "https://hills-lab.hr",
         "trackingTarget": "hills-lab"
       },
       {
         "name": "PLAYGRND",
-        "summary": "A home for local football. Alongside engineering, I work with organisers and players, support users and build the community around the product.",
+        "summary": "I write the software, film matches and help organisers get their fixtures and results online.",
         "href": "https://playgrnd.app",
         "trackingTarget": "playgrnd"
       }
@@ -49,18 +49,18 @@
     "stops": [
       {
         "period": "2013 → 2016",
-        "headline": "Learning by shipping",
-        "summary": "Freelance web and mobile work alongside my computer science studies at FESB. More than 3,000 hours of real projects before graduating."
+        "headline": "Freelancing at university",
+        "summary": "I built web and mobile apps for clients while studying computer science at FESB in Split."
       },
       {
         "period": "2015 → 2021",
-        "headline": "Enterprise, product teams and cars",
-        "summary": "Ericsson, Profico and Rimac: internal tools, client products, distributed services, vehicle telemetry and over-the-air updates."
+        "headline": "From internal tools to car telemetry",
+        "summary": "I worked on internal tools at Ericsson and client software at Profico. At Rimac I worked on vehicle telemetry and over-the-air updates."
       },
       {
         "period": "2021 → today",
         "headline": "Remote teams and my own products",
-        "summary": "Healthcare work through Povio, gaming infrastructure at ReneVerse, consulting for CryptoToday and now live commerce at Tilt. Alongside that, growing HILLS Lab and building PLAYGRND, Memoato and other products."
+        "summary": "Through Povio I worked on healthcare software. Since then I've worked on in-game advertising at ReneVerse, consulted for CryptoToday and joined Tilt. During this time I also started building PLAYGRND and Memoato."
       }
     ]
   },
@@ -83,11 +83,11 @@
     ]
   },
   "principles": {
-    "heading": "What I value.",
+    "heading": "What matters to me",
     "items": [
-      "Make the system understandable for the people who use and maintain it.",
-      "Work with the people who will live with the result.",
-      "Share what I learn through mentoring, documentation and field notes."
+      "If people have to work around something I built, I want to see how they do it.",
+      "A fast app should feel fast to the person using it, including on the requests that only occasionally get stuck.",
+      "When a fix took me a while to figure out, I like to write it up so someone else can use it."
     ]
   },
   "training": {

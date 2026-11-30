@@ -1,14 +1,14 @@
 {
   "name": "Hrvoje Pavlinovic",
-  "title": "I’m Hrvoje.\nI build backend systems.",
-  "heroStat": "13+ years in software. Based in Split, Croatia.",
+  "title": "Hrvoje Pavlinović",
+  "heroStat": "Software engineer in Split, Croatia · 13+ years in software",
   "avatar": {
     "src": "/pfptbs-avatar.png",
     "alt": "Hrvoje Pavlinovic"
   },
   "heroParagraphs": [
-    "At {{TILT_URL}} I work on live auctions, payments, shipping and the systems behind them.",
-    "I also build PLAYGRND and Memoato through HILLS Lab. I like owning the work from the first useful version through the details of running it in production."
+    "At {{TILT_URL}}, I work on what happens after someone wins a live auction, from taking the payment to getting the parcel to the buyer.",
+    "I founded HILLS Lab here in Split. I film local matches for PLAYGRND, our football app. Our other project, Memoato, is how I know how many pull-ups I've done this year."
   ],
   "socialLinks": [
     {
@@ -38,7 +38,7 @@
   ],
   "ctaLinks": [
     {
-      "label": "Get in touch",
+      "label": "Email me",
       "href": "mailto:hrvoje@pavlinovic.com",
       "trackingTarget": "email",
       "variant": "primary"
@@ -59,8 +59,8 @@
   "selectedWork": [
     {
       "name": "PLAYGRND",
-      "description": "A platform for the people who play, organise and follow local football.",
-      "detail": "My own product · Backend, product and operations",
+      "description": "Find a fixture, check who scored or look up a season you played in years ago.",
+      "detail": "Local football leagues and tournaments",
       "href": "/projects/playgrnd",
       "image": "/projects/playgrnd-home-20261016.webp",
       "imageAlt": "PLAYGRND football competitions, match results and player statistics",
@@ -69,8 +69,8 @@
     },
     {
       "name": "Memoato",
-      "description": "A personal memory product that keeps the original note close to what the system remembers.",
-      "detail": "My own product · Capture, recall and integrations",
+      "description": "I can write down a workout in my own words and find it again later, right down to the original note.",
+      "detail": "Notes, training logs and personal history",
       "href": "/projects/memoato",
       "image": "/projects/memoato-home-20261016.webp",
       "imageAlt": "Memoato homepage showing natural-language capture and remembered details",
@@ -78,5 +78,5 @@
       "height": 900
     }
   ],
-  "personalNote": "Family first, software close behind. Outside work, I’m usually around football, padel, or trying to make room for a bit of training."
+  "personalNote": "I'm a dad of two. Outside work there's the school run, football, and the occasional game of padel."
 }

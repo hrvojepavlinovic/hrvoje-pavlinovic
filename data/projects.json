@@ -1,11 +1,11 @@
 {
-  "description": "Products I build and operate through HILLS Lab, alongside earlier experiments.",
+  "description": "The football software and notebook I build at HILLS Lab, a game you can play in your browser, and a few older experiments.",
   "projects": [
     {
       "id": "playgrnd",
       "name": "PLAYGRND",
       "url": "https://playgrnd.app",
-      "description": "A platform for the people who play, organise and follow local football.",
+      "description": "Fixtures, match sheets and season records for local football leagues.",
       "image": "/projects/playgrnd-mark.png",
       "imageAlt": "PLAYGRND brand mark",
       "highlights": [
@@ -26,11 +26,11 @@
       "accent": "orange",
       "caseStudy": {
         "eyebrow": "Founder-built product case study",
-        "intro": "PLAYGRND brings playing, organising and following local football into one product. I build the software and the business around it, from organiser relationships and user support to social content and financial planning.",
+        "intro": "I play local football and film matches. With PLAYGRND, I also get to keep the record of a season, from the fixture list to who scored in the final.",
         "role": "Founder · product, engineering and operations",
         "period": "2025 - Present",
         "stage": "Live product, active development",
-        "challenge": "Local organisers, players and supporters often rely on separate league sites, messages and spreadsheets. PLAYGRND connects running competitions, arranging games and following the people involved, while keeping official records traceable and changes under the right permissions.",
+        "challenge": "A result might be on a league website, a team sheet on paper and a correction in a WhatsApp chat. I want someone looking up a match years later to be able to trace the result back to the record it came from.",
         "productLoop": [
           "Organisers run leagues and tournaments, manage teams, schedules, match sheets and results.",
           "Players build a football identity across teams and seasons, claim their profiles and keep their statistics.",
@@ -65,16 +65,16 @@
         ],
         "decisions": [
           {
-            "title": "One football graph, several useful journeys",
-            "text": "Competitions bring players in; profiles, community activity and pick-up games give them reasons to return. Shared identities and match data connect those journeys instead of creating separate products."
+            "title": "A player keeps one profile",
+            "text": "A player can change teams and still look up their goals from earlier seasons. Fixtures, results and pick-up games can all refer to the same person."
           },
           {
             "title": "SSR-first public reads",
             "text": "Player and league pages should be fast, indexable, and useful when shared. The private API remains an implementation boundary rather than a public contract."
           },
           {
-            "title": "Recomputable derived data",
-            "text": "Finished-season standings, scorers, and player statistics can be rebuilt transactionally from source records instead of becoming cache-shaped truth."
+            "title": "Keep the original match sheets",
+            "text": "If an organiser corrects a result, I can rebuild the table and the players' season totals from the match records."
           },
           {
             "title": "Automation with human ownership",
@@ -87,7 +87,7 @@
           "WhatsApp sign-in, profile claims and reviewed changes to official records",
           "A Go/PostgreSQL backend, Redis read snapshots and production tooling for releases, health checks and backups"
         ],
-        "next": "I have a BALLR camera and have started testing match recording and live-streaming workflows. The next step is connecting that coverage to PLAYGRND: match recordings, personal highlights and, further ahead, live score-and-scorer overlays. Video is at the camera-testing stage; these product features are planned.",
+        "next": "I film matches with a BALLR camera and have been testing how to follow the play and link a goal to the right moment in the footage. I would like players to be able to find their own highlights. Live score and scorer overlays are a longer-term idea.",
         "related": [
           {
             "label": "The product pitch",
@@ -108,16 +108,16 @@
         ],
         "loopTitle": "Playing, organising and following football.",
         "founderWork": {
-          "title": "One founder, AI-enabled.",
-          "intro": "I use AI across research, design, development, content and operations. It lets me take on a broad range of startup work while staying hands-on with the people who use the product. I also run HILLS Lab, a four-person engineering studio.",
+          "title": "My part in PLAYGRND",
+          "intro": "I run HILLS Lab, a studio of four. On PLAYGRND my work ranges from writing code with AI tools to setting up a camera at the pitch and helping organisers after a match.",
           "areas": [
             {
               "title": "On the ground",
-              "text": "Talking with players and organisers, attending local events and building relationships are part of the job. Those conversations shape the product and help grow a local football community."
+              "text": "I play football, attend local matches and film games. I get to see how people use PLAYGRND when they have a match to run."
             },
             {
               "title": "Organisers and user support",
-              "text": "I help organisers get started, bring in competition archives, set up their workflows and resolve day-to-day questions and issues. Support feeds directly into what I build next."
+              "text": "I help organisers set up competitions, bring in old results and resolve questions about the records."
             },
             {
               "title": "Social content and distribution",
@@ -133,7 +133,7 @@
       },
       "statusLabel": "Live · active development",
       "kind": "product",
-      "contribution": "Founder of PLAYGRND and HILLS Lab. I combine hands-on engineering with product direction, local community work, user support, growth and financial planning, using AI throughout the workflow.",
+      "contribution": "I write code, help organisers bring their leagues online and film matches. I also look after the budget and the business side of PLAYGRND.",
       "screenshot": {
         "src": "/projects/playgrnd-desktop-20261014-2880.webp",
         "alt": "PLAYGRND homepage with competitions, the community feed and player statistics",
@@ -147,7 +147,7 @@
       "id": "memoato",
       "name": "Memoato",
       "url": "https://memoato.com",
-      "description": "Personal memory for the context that disappears between trackers, calendars and notes.",
+      "description": "A notebook you can search in your own words, with the original entry behind each result.",
       "highlights": [
         "Original notes saved before structured facts are extracted",
         "Reviewable details and corrections linked back to the source",
@@ -164,7 +164,7 @@
       "accent": "emerald",
       "caseStudy": {
         "eyebrow": "Personal software case study",
-        "intro": "Memoato starts with an ordinary sentence about your day and keeps the original note intact. I build the product and the underlying memory system: capture, structured facts, corrections, integrations and recall.",
+        "intro": "I use Memoato to keep track of things like training. I can write a set of pull-ups the way I'd say it, then look up my total later. If Memoato reads the note wrong, I can correct it and still see what I wrote.",
         "role": "Founder and hands-on engineer",
         "period": "2025 - Present",
         "stage": "Live product, active development",
@@ -237,7 +237,7 @@
       },
       "statusLabel": "Live · early product",
       "kind": "product",
-      "contribution": "Founder and hands-on engineer. I work on natural-language capture, the underlying record model, integrations and the path from a saved note to useful recall.",
+      "contribution": "I built the way Memoato saves a note, picks out details and lets you correct them later.",
       "screenshot": {
         "src": "/projects/memoato-20261016.webp",
         "alt": "Memoato public homepage showing a preserved note and the context remembered from it",
@@ -250,7 +250,7 @@
       "id": "playgrnd-draft",
       "name": "PLAYGRND Draft",
       "url": "https://draft.playgrnd.app",
-      "description": "A fast football draft game where you spin iconic national-team tournament squads, build an XI, simulate a tournament, and share the result.",
+      "description": "Pick an XI from historic national teams, play out a tournament and share how your side did.",
       "highlights": [
         "Spin a historical squad, choose a player and build an XI",
         "Drafting and simulation run locally, without a login",
@@ -267,7 +267,7 @@
       "accent": "green",
       "caseStudy": {
         "eyebrow": "Interactive product case study",
-        "intro": "I built PLAYGRND Draft as a fast football game for short mobile sessions: spin an iconic national-team tournament squad, draft an all-time XI by position, simulate the tournament, and share the result.",
+        "intro": "I wanted a football game I could play on my phone in a few spare minutes. You draw a national squad from a past tournament, choose a player and build your XI. Once the team is ready, the tournament runs in your browser.",
         "role": "Founder, product designer, and engineer",
         "period": "2026 - Present",
         "stage": "Live experiment, active iteration",
@@ -353,7 +353,7 @@
       "id": "hills-lab",
       "name": "HILLS Lab",
       "url": "https://hills-lab.hr",
-      "description": "The four-person engineering studio I founded in Split. We build products and work with software teams on backends, delivery and production.",
+      "description": "The four-person engineering studio I founded in Split.",
       "highlights": [
         "Backend and product engineering for client teams",
         "The home of PLAYGRND, Memoato and other in-house products",
@@ -372,7 +372,7 @@
       "kind": "studio",
       "image": "/projects/hills-lab-mark.svg",
       "imageAlt": "HILLS Lab mark",
-      "contribution": "Founder and hands-on engineer. I work with the team across client delivery, our own products, infrastructure and operations."
+      "contribution": "I work with the team on client apps as well as our own. We build new products and help bring down the running costs of existing ones."
     },
     {
       "id": "xxi-today",

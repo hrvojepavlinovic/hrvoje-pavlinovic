@@ -163,8 +163,8 @@ export default function HomePage({
         >
           <div class="home-section-heading">
             <div>
-              <h2 id="home-work-title">Things I’m building.</h2>
-              <p>My own products, alongside the work I do with client teams.</p>
+              <h2 id="home-work-title">My own projects</h2>
+              <p>Two apps I use myself.</p>
             </div>
             <a
               class="home-link"
@@ -268,8 +268,8 @@ export default function HomePage({
         >
           <div class="home-section-heading">
             <div>
-              <h2 id="home-writing-title">Notes from the work.</h2>
-              <p>Engineering, products, and the life around them.</p>
+              <h2 id="home-writing-title">From my notebook</h2>
+              <p>What I’ve been filming, testing and thinking about.</p>
             </div>
             <a
               class="home-link"
@@ -400,7 +400,7 @@ export default function HomePage({
           class="home-contact-close home-section"
           aria-labelledby="home-contact-title"
         >
-          <h2 id="home-contact-title">Have something in mind?</h2>
+          <h2 id="home-contact-title">Write to me</h2>
           <a
             href="mailto:hrvoje@pavlinovic.com"
             class="home-email"

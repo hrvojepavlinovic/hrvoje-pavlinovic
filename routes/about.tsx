@@ -52,7 +52,7 @@ export default function About({ data }: PageProps<AboutRouteData>) {
         />
         <meta
           name="description"
-          content="About Hrvoje Pavlinovic, a senior backend engineer building reliable production systems for complex products and product-heavy teams."
+          content="How Hrvoje Pavlinović got started in software, what he works on at Tilt and HILLS Lab, and where local football fits in."
         />
         <meta
           name="keywords"
@@ -71,7 +71,7 @@ export default function About({ data }: PageProps<AboutRouteData>) {
         />
         <meta
           property="og:description"
-          content="Senior backend engineer building reliable production systems for complex products."
+          content="How Hrvoje Pavlinović got started in software, what he works on at Tilt and HILLS Lab, and where local football fits in."
         />
 
         <meta property="og:site_name" content="Hrvoje Pavlinovic" />
@@ -89,7 +89,7 @@ export default function About({ data }: PageProps<AboutRouteData>) {
         />
         <meta
           name="twitter:description"
-          content="Senior backend engineer building reliable production systems for complex products."
+          content="How Hrvoje Pavlinović got started in software, what he works on at Tilt and HILLS Lab, and where local football fits in."
         />
 
         {/* Canonical URL */}
@@ -106,7 +106,7 @@ export default function About({ data }: PageProps<AboutRouteData>) {
               "name": "Hrvoje Pavlinovic",
               "alternateName": "@0xhp10",
               "description":
-                "Senior backend engineer building reliable production systems for complex products.",
+                "How Hrvoje Pavlinović got started in software, what he works on at Tilt and HILLS Lab, and where local football fits in.",
               "image": "https://hrvoje.pavlinovic.com/pfptbs.png",
               "url": "https://hrvoje.pavlinovic.com",
               "sameAs": [

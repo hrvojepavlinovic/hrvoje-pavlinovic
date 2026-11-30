@@ -1,7 +1,7 @@
 {
   "hero": {
     "title": "Resume",
-    "subtitle": "13+ years building backend platforms for commerce, payments, logistics, and product-heavy teams"
+    "subtitle": "13+ years in software, from vehicle telemetry at Rimac to live auctions at Tilt"
   },
   "profile": {
     "name": "Hrvoje Pavlinovic",
@@ -31,7 +31,7 @@
     ]
   },
   "professionalSummary": {
-    "description": "Senior Backend & Product Engineer with 13+ years of experience turning ambiguous, domain-heavy problems into dependable production systems. Recent work spans live commerce, auctions, payments, shipping, real-time workflows, PostgreSQL, event-driven services, and AWS infrastructure. At Tilt, I work across a large distributed commerce platform where delivery speed has to stay grounded in clear trade-offs, scoped operational access, and careful releases. I am strongest when I can own the path from problem framing and system design through implementation, debugging, rollout, and ongoing operation."
+    "description": "I work on the backend for live auctions, payments and shipping at Tilt, using PostgreSQL, event-driven services and AWS. Earlier in my career I built systems for vehicle telemetry and over-the-air updates at Rimac. I also founded HILLS Lab in Split, where I develop PLAYGRND and Memoato alongside client work."
   },
   "skills": {
     "coreExpertise": [
