@@ -614,6 +614,9 @@
   .home-section {
     padding-block: 3.25rem;
   }
+  .home-personal {
+    padding-block-end: 0;
+  }
   .home-section-heading {
     margin-bottom: 1.75rem;
   }
