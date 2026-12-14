@@ -6,7 +6,7 @@ import MotionEffects from "../islands/MotionEffects.tsx";
 
 const SITE_TITLE = "Hrvoje Pavlinovic";
 const SITE_URL = "https://hrvoje.pavlinovic.com";
-const STYLESHEET_URL = "/styles.css?v=20261214-ink";
+const STYLESHEET_URL = "/styles.css?v=20261214-ink-2";
 
 const deriveDefaultTitle = (pathname: string) => {
   if (pathname === "/" || pathname === "") return SITE_TITLE;

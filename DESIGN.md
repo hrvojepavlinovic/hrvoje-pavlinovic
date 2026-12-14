@@ -117,6 +117,11 @@ alternatives.
 
 ## Elevation & Depth
 
+Use one divider per boundary. For stacked rows use the shared `divided-list`
+pattern. It draws a rule only between visible siblings. The next section owns
+its top edge. Check the last row against that section with disclosures open,
+closed and absent, on narrow and wide screens.
+
 Use fine horizontal rules between employers, projects and articles. The
 portrait's ink and torn edge belong to the artwork. A directional dark overlay
 keeps text readable over the pitch. On narrow screens the text has its own solid

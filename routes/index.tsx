@@ -70,7 +70,7 @@ export default function Home({ data }: PageProps<HomeRouteData>) {
         {/* Primary Meta Tags */}
         <title>{homeData.metaTitle}</title>
         <meta name="title" content={homeData.metaTitle} />
-        <link rel="stylesheet" href="/home-20261214.css" />
+        <link rel="stylesheet" href="/home-20261214.css?v=2" />
         <link rel="stylesheet" href="/recommendations.css" />
         <link
           rel="preload"

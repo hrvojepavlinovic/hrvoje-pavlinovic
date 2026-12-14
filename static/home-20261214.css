@@ -465,12 +465,11 @@
 }
 .home-personal-data details {
   padding-block: 0.75rem;
-  border-bottom: 1px solid var(--line);
   font-size: 1rem;
 }
 .home-personal-data summary {
   display: list-item;
-  padding-block: 0.5rem;
+  padding-block: 0.7rem;
   cursor: pointer;
   font-weight: 600;
 }
@@ -540,9 +539,6 @@
 .home-email svg {
   width: 0.86em;
   height: 0.86em;
-}
-.home-personal-data summary {
-  padding-block: 0.7rem;
 }
 @media (max-width: 980px) {
   .home-intro {

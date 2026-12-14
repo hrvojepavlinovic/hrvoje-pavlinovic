@@ -162,7 +162,6 @@
   grid-template-columns: 9rem minmax(0, 1fr);
   gap: 2rem;
   padding-block: 1.75rem;
-  border-bottom: 1px solid var(--line);
 }
 .blog-note-row:first-child {
   margin-top: 1rem;

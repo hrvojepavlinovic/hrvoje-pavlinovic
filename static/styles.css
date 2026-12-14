@@ -295,10 +295,14 @@ button {
   display: none;
 }
 
+/* The next section owns its boundary. Only separate visible list items. */
+.divided-list > :not([hidden]) ~ :not([hidden]) {
+  border-block-start: 1px solid var(--line);
+}
+
 .mobile-nav-link {
   display: block;
   padding-block: 1.25rem;
-  border-bottom: 1px solid var(--line);
   color: var(--ink-muted);
   font: 700 1.5rem var(--font-display);
   transition: color 180ms ease, transform 320ms cubic-bezier(0.16, 1, 0.3, 1);

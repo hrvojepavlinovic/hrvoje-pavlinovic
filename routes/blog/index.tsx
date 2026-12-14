@@ -60,7 +60,7 @@ export default function BlogPage({ data }: PageProps<BlogPageData>) {
     <>
       <Head>
         <title>{title}</title>
-        <link rel="stylesheet" href="/blog-20261016-v2.css?v=20261214" />
+        <link rel="stylesheet" href="/blog-20261016-v2.css?v=20261214-2" />
         <link
           rel="preload"
           href="/fonts/source-sans-3-latin-wght-normal.woff2"
@@ -160,7 +160,7 @@ export default function BlogPage({ data }: PageProps<BlogPageData>) {
             </div>
             {notes.length > 0
               ? (
-                <div>
+                <div class="divided-list">
                   {notes.map((article) => (
                     <article key={article.slug} class="blog-note-row">
                       <div class="blog-note-date">

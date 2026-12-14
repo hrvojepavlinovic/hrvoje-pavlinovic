@@ -406,7 +406,7 @@ export default function HomePage({
               More about me<Arrow />
             </a>
           </div>
-          <div class="home-personal-data">
+          <div class="home-personal-data divided-list">
             {categories.length > 0 && (
               <details>
                 <summary>Personal stats from Memoato</summary>

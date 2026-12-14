@@ -108,7 +108,10 @@ export default function MobileMenu({ pathname }: { pathname: string }) {
               </svg>
             </button>
           </div>
-          <nav aria-label="Main navigation" class="mobile-menu-links">
+          <nav
+            aria-label="Main navigation"
+            class="mobile-menu-links divided-list"
+          >
             {navigation.map(({ href, label }) => (
               <a
                 key={href}
