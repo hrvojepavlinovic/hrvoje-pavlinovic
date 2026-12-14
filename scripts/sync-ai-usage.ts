@@ -38,7 +38,7 @@ const timezone = option("timezone") ?? DEFAULT_TIMEZONE;
 
 const sessionIdFromPath = (path: string): string => {
   const match = basename(path).match(
-    /([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})\.jsonl$/i,
+    /([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})\.jsonl(?:\.zst)?$/i,
   );
   return match?.[1] ?? basename(path);
 };
@@ -52,7 +52,7 @@ async function collectSessionFiles(): Promise<Map<string, string>> {
       for await (
         const entry of walk(root, {
           includeDirs: false,
-          exts: [".jsonl"],
+          match: [/\.jsonl(?:\.zst)?$/],
         })
       ) {
         const sessionId = sessionIdFromPath(entry.path);
@@ -80,6 +80,16 @@ const numberValue = (value: number | undefined): number =>
 
 const accumulators = new Map<string, DayAccumulator>();
 const sessionFiles = await collectSessionFiles();
+if (!sessionFiles.size) throw new Error("No Codex sessions found");
+// ripgrep can silently skip compressed logs if the decoder is unavailable.
+if ([...sessionFiles.values()].some((path) => path.endsWith(".zst"))) {
+  const decoder = await new Deno.Command("zstd", {
+    args: ["--version"],
+  }).output();
+  if (!decoder.success) {
+    throw new Error("Install zstd to read archived sessions");
+  }
+}
 let skippedLines = 0;
 
 async function* streamLines(
@@ -108,6 +118,8 @@ type DayAccumulator = AIToolUsageDay;
 
 const command = new Deno.Command("rg", {
   args: [
+    "--search-zip",
+    "--threads=3",
     "--no-filename",
     "--text",
     "--fixed-strings",
@@ -163,6 +175,7 @@ if (status.code > 1) {
 
 const days: AIToolUsageDay[] = [...accumulators.values()]
   .sort((a, b) => a.date.localeCompare(b.date));
+if (!days.length) throw new Error("No Codex token usage found");
 
 const snapshot: AIUsageSnapshot = {
   generatedAt: new Date().toISOString(),

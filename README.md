@@ -40,6 +40,7 @@ Most copy is JSON-driven.
   file.
 - Public AI usage on the home page comes from `data/ai-usage.json`. Refresh the
   sanitized Codex aggregates manually with `deno task usage:sync`; the script
+  uses ripgrep and zstd to include both plain and compressed session logs. It
   reads token events only and never writes prompts or conversation content.
 
 Tokenized copy like `{{TILT_URL}}` is resolved via `utils/contentTokens.tsx`.
