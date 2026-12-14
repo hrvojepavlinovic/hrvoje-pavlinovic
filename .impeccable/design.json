@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-14T21:20:51.125305+00:00",
+  "title": "Hrvoje Pavlinović",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "displayName": "Cobalt",
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15% 0.2526 265.5)",
+          "oklch(26% 0.2526 265.5)",
+          "oklch(38% 0.2526 265.5)",
+          "oklch(49% 0.2526 265.5)",
+          "oklch(61% 0.2526 265.5)",
+          "oklch(72% 0.2526 265.5)",
+          "oklch(84% 0.2526 265.5)",
+          "oklch(95% 0.2526 265.5)"
+        ]
+      },
+      "primary-hover": {
+        "displayName": "Deep cobalt",
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15% 0.2179 265.6)",
+          "oklch(26% 0.2179 265.6)",
+          "oklch(38% 0.2179 265.6)",
+          "oklch(49% 0.2179 265.6)",
+          "oklch(61% 0.2179 265.6)",
+          "oklch(72% 0.2179 265.6)",
+          "oklch(84% 0.2179 265.6)",
+          "oklch(95% 0.2179 265.6)"
+        ]
+      },
+      "paper": {
+        "displayName": "Warm paper",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0026 106.4)",
+          "oklch(26% 0.0026 106.4)",
+          "oklch(38% 0.0026 106.4)",
+          "oklch(49% 0.0026 106.4)",
+          "oklch(61% 0.0026 106.4)",
+          "oklch(72% 0.0026 106.4)",
+          "oklch(84% 0.0026 106.4)",
+          "oklch(95% 0.0026 106.4)"
+        ]
+      },
+      "ink": {
+        "displayName": "Black ink",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0062 271.1)",
+          "oklch(26% 0.0062 271.1)",
+          "oklch(38% 0.0062 271.1)",
+          "oklch(49% 0.0062 271.1)",
+          "oklch(61% 0.0062 271.1)",
+          "oklch(72% 0.0062 271.1)",
+          "oklch(84% 0.0062 271.1)",
+          "oklch(95% 0.0062 271.1)"
+        ]
+      },
+      "muted": {
+        "displayName": "Secondary text",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0155 266.6)",
+          "oklch(26% 0.0155 266.6)",
+          "oklch(38% 0.0155 266.6)",
+          "oklch(49% 0.0155 266.6)",
+          "oklch(61% 0.0155 266.6)",
+          "oklch(72% 0.0155 266.6)",
+          "oklch(84% 0.0155 266.6)",
+          "oklch(95% 0.0155 266.6)"
+        ]
+      },
+      "line": {
+        "displayName": "Fine rule",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0011 197.1)",
+          "oklch(26% 0.0011 197.1)",
+          "oklch(38% 0.0011 197.1)",
+          "oklch(49% 0.0011 197.1)",
+          "oklch(61% 0.0011 197.1)",
+          "oklch(72% 0.0011 197.1)",
+          "oklch(84% 0.0011 197.1)",
+          "oklch(95% 0.0011 197.1)"
+        ]
+      },
+      "white": {
+        "displayName": "White",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.0)",
+          "oklch(26% 0.0000 0.0)",
+          "oklch(38% 0.0000 0.0)",
+          "oklch(49% 0.0000 0.0)",
+          "oklch(61% 0.0000 0.0)",
+          "oklch(72% 0.0000 0.0)",
+          "oklch(84% 0.0000 0.0)",
+          "oklch(95% 0.0000 0.0)"
+        ]
+      },
+      "charcoal": {
+        "displayName": "Charcoal",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0082 274.5)",
+          "oklch(26% 0.0082 274.5)",
+          "oklch(38% 0.0082 274.5)",
+          "oklch(49% 0.0082 274.5)",
+          "oklch(61% 0.0082 274.5)",
+          "oklch(72% 0.0082 274.5)",
+          "oklch(84% 0.0082 274.5)",
+          "oklch(95% 0.0082 274.5)"
+        ]
+      },
+      "night-ink": {
+        "displayName": "Pale ink",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.0026 106.4)",
+          "oklch(26% 0.0026 106.4)",
+          "oklch(38% 0.0026 106.4)",
+          "oklch(49% 0.0026 106.4)",
+          "oklch(61% 0.0026 106.4)",
+          "oklch(72% 0.0026 106.4)",
+          "oklch(84% 0.0026 106.4)",
+          "oklch(95% 0.0026 106.4)"
+        ]
+      },
+      "night-link": {
+        "displayName": "Evening blue",
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15% 0.1236 269.6)",
+          "oklch(26% 0.1236 269.6)",
+          "oklch(38% 0.1236 269.6)",
+          "oklch(49% 0.1236 269.6)",
+          "oklch(61% 0.1236 269.6)",
+          "oklch(72% 0.1236 269.6)",
+          "oklch(84% 0.1236 269.6)",
+          "oklch(95% 0.1236 269.6)"
+        ]
+      },
+      "pitch": {
+        "displayName": "PLAYGRND lime",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.2092 126.0)",
+          "oklch(26% 0.2092 126.0)",
+          "oklch(38% 0.2092 126.0)",
+          "oklch(49% 0.2092 126.0)",
+          "oklch(61% 0.2092 126.0)",
+          "oklch(72% 0.2092 126.0)",
+          "oklch(84% 0.2092 126.0)",
+          "oklch(95% 0.2092 126.0)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Name",
+        "purpose": "Two-line introduction"
+      }
+    },
+    "motion": [
+      {
+        "name": "Replay",
+        "value": "300ms cubic-bezier(0.16,1,0.3,1)",
+        "purpose": "Replay icon on hover"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "portrait",
+        "value": "700px"
+      },
+      {
+        "name": "gallery",
+        "value": "740px"
+      },
+      {
+        "name": "navigation",
+        "value": "768px"
+      },
+      {
+        "name": "feature",
+        "value": "980px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Get in touch",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "General contact",
+      "html": "<button class=\"ds-button\">Get in touch <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"><path d=\"M6 18 18 6M6 6h12v12\"/></svg></button>",
+      "css": ".ds-button {display:inline-flex;align-items:center;gap:.6rem;font:700 .975rem/1.25 var(--font-display,Manrope,sans-serif);letter-spacing:-.012em;padding:.8rem 1.3rem;min-height:3.125rem;border-radius:.55rem;border:1px solid transparent;cursor:pointer;transition:background-color .16s ease,border-color .16s ease}.ds-button{background:#204cf4;color:#fff;border-color:transparent}.ds-button:hover{background:#1739c5}.ds-button:focus-visible{outline:2px solid var(--accent,#204cf4);outline-offset:4px}"
+    },
+    {
+      "name": "View CV",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Secondary action",
+      "html": "<button class=\"ds-button\">View CV </button>",
+      "css": ".ds-button {display:inline-flex;align-items:center;gap:.6rem;font:700 .975rem/1.25 var(--font-display,Manrope,sans-serif);letter-spacing:-.012em;padding:.8rem 1.3rem;min-height:3.125rem;border-radius:.55rem;border:1px solid transparent;cursor:pointer;transition:background-color .16s ease,border-color .16s ease}.ds-button{background:transparent;color:var(--ink,#141518);border-color:var(--line-strong,#c3c6cb)}.ds-button:hover{border-color:var(--ink,#141518)}.ds-button:focus-visible{outline:2px solid var(--accent,#204cf4);outline-offset:4px}"
+    },
+    {
+      "name": "Investor pitch",
+      "kind": "button",
+      "refersTo": "button-pitch",
+      "description": "PLAYGRND investor action",
+      "html": "<button class=\"ds-button\">Investor pitch <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"><path d=\"M6 18 18 6M6 6h12v12\"/></svg></button>",
+      "css": ".ds-button {display:inline-flex;align-items:center;gap:.6rem;font:700 .975rem/1.25 var(--font-display,Manrope,sans-serif);letter-spacing:-.012em;padding:.8rem 1.3rem;min-height:3.125rem;border-radius:.55rem;border:1px solid transparent;cursor:pointer;transition:background-color .16s ease,border-color .16s ease}.ds-button{background:var(--pitch,#c0fa44);color:#101310;border-color:transparent}.ds-button:hover{background:#d5ff80}.ds-button:focus-visible{outline:2px solid var(--accent,#204cf4);outline-offset:4px}"
+    },
+    {
+      "name": "Search",
+      "kind": "input",
+      "refersTo": "search",
+      "description": "Search the archive by title, description or tag.",
+      "html": "<input class=\"ds-search\" type=\"search\" placeholder=\"Search writing\" aria-label=\"Search writing\">",
+      "css": ".ds-search{width:min(100%,27rem);min-height:3rem;padding:.6rem .85rem;border:1px solid var(--line-strong,#c3c6cb);border-radius:4px;background:var(--canvas,#fafaf8);color:var(--ink,#141518);font:1rem var(--font-body,sans-serif)}.ds-search:hover{border-color:var(--ink,#141518)}.ds-search:focus-visible{outline:2px solid var(--accent,#204cf4);outline-offset:4px}"
+    },
+    {
+      "name": "Main navigation",
+      "kind": "nav",
+      "description": "Desktop text links with visible current route.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#work\">Work</a><a href=\"#playgrnd\">PLAYGRND</a><a href=\"/projects\" aria-current=\"page\">Projects</a></nav>",
+      "css": ".ds-nav{display:flex;gap:1.5rem;font:650 .9375rem var(--font-display,Manrope,sans-serif)}.ds-nav a{line-height:2.75rem;text-decoration:none;color:var(--ink,#141518)}.ds-nav a:hover,.ds-nav [aria-current]{color:var(--accent,#204cf4)}.ds-nav [aria-current]{box-shadow:inset 0 -2px currentColor}.ds-nav a:focus-visible{outline:2px solid var(--accent,#204cf4);outline-offset:4px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Local football programme",
+    "overview": "The design takes its cues from a local football programme. A two-line name and a black-and-white portrait printed over cobalt ink introduce the engineer. Company marks lead to a piece of work and an account from the person who saw it ship.\n\nGenerous margins and open columns leave room for full quotations. A night match gives PLAYGRND its own place on the page. A reader can jump straight to the moment a goal was scored.",
+    "keyCharacteristics": [
+      "Cobalt ink",
+      "Match photography",
+      "Signed recommendations"
+    ],
+    "rules": [
+      {
+        "name": "Product identity",
+        "body": "Keep lime inside PLAYGRND artwork, its wordmark and its investor action.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Pair each engineering claim with the relevant work or source.",
+      "Show a date and unit with public product figures.",
+      "Keep the goal replay, pitch and email independently accessible."
+    ],
+    "donts": [
+      "Don't crop recommendations or hide them in a carousel.",
+      "Don't add a coloured ring around the portrait.",
+      "Don't present prototype scores as live results."
+    ]
+  }
+}

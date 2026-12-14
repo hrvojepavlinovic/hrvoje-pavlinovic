@@ -6,22 +6,19 @@
   src: url("/fonts/source-sans-3-latin-wght-normal.woff2") format("woff2");
 }
 .blog-page {
-  --blog-accent: #9d4310;
+  --blog-accent: var(--accent);
   font-family: "Source Sans 3", sans-serif;
   font-size: 1.1875rem;
   line-height: 1.6;
-}
-.dark .blog-page {
-  --blog-accent: #ffae6e;
 }
 .blog-page :is(h1, h2, h3, p, figure, blockquote) {
   margin: 0;
 }
 .blog-page :is(h1, h2, h3) {
   color: var(--ink);
-  font-family: "Source Sans 3", sans-serif;
-  font-weight: 600;
-  letter-spacing: -0.025em;
+  font-family: var(--font-display);
+  font-weight: 750;
+  letter-spacing: -0.034em;
 }
 .blog-page h1 {
   font-size: clamp(3rem, 5.5vw, 4.5rem);

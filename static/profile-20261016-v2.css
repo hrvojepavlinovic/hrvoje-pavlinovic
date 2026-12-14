@@ -6,22 +6,19 @@
   src: url("/fonts/source-sans-3-latin-wght-normal.woff2") format("woff2");
 }
 .profile-page {
-  --profile-accent: #9d4310;
+  --profile-accent: var(--accent);
   font-family: "Source Sans 3", sans-serif;
   font-size: 1.1875rem;
   line-height: 1.6;
-}
-.dark .profile-page {
-  --profile-accent: #ffae6e;
 }
 .profile-page :is(h1, h2, h3, p, figure, blockquote, dl, ul) {
   margin: 0;
 }
 .profile-page :is(h1, h2, h3) {
-  font-family: "Source Sans 3", sans-serif;
+  font-family: var(--font-display);
   color: var(--ink);
-  font-weight: 600;
-  letter-spacing: -0.025em;
+  font-weight: 750;
+  letter-spacing: -0.034em;
 }
 .profile-page h1 {
   font-size: clamp(3rem, 5.5vw, 4.5rem);

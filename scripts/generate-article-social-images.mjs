@@ -85,7 +85,7 @@ for (const article of blog.articles) {
   const title = lines.map((line, index) =>
     `<text x="64" y="${
       184 + index * size * 1.14
-    }" font-size="${size}" font-weight="600" fill="#f3f5f3">${
+    }" font-size="${size}" font-weight="600" fill="#f5f5f3">${
       escape(line)
     }</text>`
   ).join("");
@@ -96,11 +96,11 @@ for (const article of blog.articles) {
     timeZone: "UTC",
   }).format(new Date(article.createdAt));
   const svg =
-    `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><rect width="1200" height="630" fill="#191d21"/><g font-family="Source Sans 3"><text x="64" y="70" font-size="23" fill="#a8b0b5">Field notes / ${
+    `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><rect width="1200" height="630" fill="#141519"/><g font-family="Source Sans 3"><text x="64" y="70" font-size="23" fill="#b6b9c3">Field notes / ${
       escape(topic)
-    }</text><rect x="1100" y="46" width="22" height="22" rx="3" fill="#ff9847" transform="rotate(45 1111 57)"/>${title}<path d="M64 498H1136" stroke="#42484e"/><text x="64" y="548" font-size="29" font-weight="600" fill="#f3f5f3">Hrvoje Pavlinovic</text><text x="1136" y="548" text-anchor="end" font-size="23" fill="#ffae6e">${
+    }</text><rect x="1100" y="46" width="22" height="22" rx="3" fill="#204cf4" transform="rotate(45 1111 57)"/>${title}<path d="M64 498H1136" stroke="#42484e"/><text x="64" y="548" font-size="29" font-weight="600" fill="#f5f5f3">Hrvoje Pavlinovic</text><text x="1136" y="548" text-anchor="end" font-size="23" fill="#91acff">${
       escape(date)
-    }</text><text x="64" y="588" font-size="23" fill="#a8b0b5">hrvoje.pavlinovic.com</text></g></svg>`;
+    }</text><text x="64" y="588" font-size="23" fill="#b6b9c3">hrvoje.pavlinovic.com</text></g></svg>`;
   const renderer = new Resvg(svg, {
     font: {
       fontBuffers: fonts,

@@ -12,9 +12,9 @@
   justify-content: space-between;
   align-items: center;
   gap: 0.5rem 2rem;
-  width: min(100%, 68rem);
+  width: var(--frame);
   margin-inline: auto;
-  padding: 1.25rem 2rem;
+  padding: 1.25rem 0;
   font-family: "Source Sans 3", sans-serif;
 }
 
@@ -64,7 +64,7 @@
 @media (max-width: 767px) {
   .footer-inner {
     gap: 0.25rem 1.5rem;
-    padding: 1rem 1.25rem;
+    padding: 1rem 0;
   }
 
   .footer-links {

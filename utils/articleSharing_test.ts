@@ -41,7 +41,7 @@ Deno.test("new and retitled articles use a valid fallback until covers regenerat
   };
   assertEquals(
     articleSocialImage(article).src,
-    "https://hrvoje.pavlinovic.com/social/blog-20261016.png",
+    "https://hrvoje.pavlinovic.com/social/blog-20261214.png",
   );
   const retitled = { ...blog.articles[0], title: "A different title" };
   assertEquals(

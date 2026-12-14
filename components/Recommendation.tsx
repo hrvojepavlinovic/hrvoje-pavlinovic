@@ -3,27 +3,33 @@ import ProjectArrow from "./ProjectArrow.tsx";
 
 interface Props {
   reference: Reference;
+  showCompany?: boolean;
   onTrack?: (target: string) => void;
 }
 
-export default function Recommendation({ reference, onTrack }: Props) {
+export default function Recommendation(
+  { reference, onTrack, showCompany = true }: Props,
+) {
   return (
     <figure class="recommendation">
-      <a
-        class="recommendation-brand"
-        href={reference.companyUrl}
-        target="_blank"
-        rel="noopener noreferrer"
-        onClick={() => onTrack?.(`recommendation-company-${reference.company}`)}
-      >
-        <img
-          src={reference.logo}
-          alt={reference.company}
-          width="120"
-          height="30"
-          loading="lazy"
-        />
-      </a>
+      {showCompany && (
+        <a
+          class="recommendation-brand"
+          href={reference.companyUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={() =>
+            onTrack?.(`recommendation-company-${reference.company}`)}
+        >
+          <img
+            src={reference.logo}
+            alt={reference.company}
+            width="120"
+            height="30"
+            loading="lazy"
+          />
+        </a>
+      )}
       <blockquote>
         <p>{reference.quote}</p>
       </blockquote>

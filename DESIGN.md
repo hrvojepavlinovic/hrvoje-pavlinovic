@@ -1,152 +1,195 @@
-# Personal site design
+---
+name: Hrvoje Pavlinović
+description: An engineering portfolio with the typography and photography of a local football programme.
+colors:
+  primary: "#204cf4"
+  primary-hover: "#1739c5"
+  paper: "#fafaf8"
+  ink: "#141518"
+  muted: "#535760"
+  line: "#dedfdf"
+  white: "#ffffff"
+  charcoal: "#141519"
+  night-ink: "#f5f5f3"
+  night-link: "#91acff"
+  pitch: "#c0fa44"
+typography:
+  display:
+    fontFamily: "Manrope, Source Sans 3, sans-serif"
+    fontSize: "clamp(3.75rem, 7.85vw, 6rem)"
+    fontWeight: 800
+    lineHeight: 1.005
+    letterSpacing: "-0.04em"
+  headline:
+    fontFamily: "Manrope, Source Sans 3, sans-serif"
+    fontSize: "clamp(2rem, 3.65vw, 2.95rem)"
+    fontWeight: 780
+    lineHeight: 1.12
+    letterSpacing: "-0.035em"
+  body:
+    fontFamily: "Source Sans 3, sans-serif"
+    fontSize: "1.1875rem"
+    fontWeight: 400
+    lineHeight: 1.53
+  action:
+    fontFamily: "Manrope, Source Sans 3, sans-serif"
+    fontSize: "0.975rem"
+    fontWeight: 700
+    lineHeight: 1.25
+    letterSpacing: "-0.012em"
+rounded:
+  field: "4px"
+  image: "8px"
+  action: "0.55rem"
+  feature: "1rem"
+spacing:
+  actions: "0.875rem"
+  columns: "clamp(1.75rem, 4vw, 4.5rem)"
+components:
+  button-primary:
+    backgroundColor: "{colors.primary}"
+    textColor: "{colors.white}"
+    typography: "{typography.action}"
+    rounded: "{rounded.action}"
+    padding: "0.8rem 1.3rem"
+  button-primary-hover:
+    backgroundColor: "{colors.primary-hover}"
+  button-secondary:
+    textColor: "{colors.ink}"
+    typography: "{typography.action}"
+    rounded: "{rounded.action}"
+    padding: "0.8rem 1.3rem"
+  button-pitch:
+    backgroundColor: "{colors.pitch}"
+    textColor: "{colors.ink}"
+    typography: "{typography.action}"
+    rounded: "{rounded.action}"
+  search:
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.field}"
+    padding: "0.6rem 0.85rem"
+---
 
-## Current task scope
+# Hrvoje Pavlinović
 
-The homepage refinement approved on 16 October 2026 keeps the existing neutral
-surfaces, warm orange identity, portrait and dark/light themes. This is an
-extension of the incumbent site, not a replacement of its brand.
+## Overview
 
-## Homepage direction
+The design takes its cues from a local football programme. A two-line name and a
+black-and-white portrait printed over cobalt ink introduce the engineer. Company
+marks lead to a piece of work and an account from the person who saw it ship.
 
-- A personal introduction, selected work, all six original recommendations,
-  selected writing, a small personal section and a direct contact close.
-- Source Sans 3, self-hosted, gives the homepage a readable body/display voice.
-  Existing monospace remains for dates, small data labels and the shared chrome.
-- Open sections and thin rules instead of repeated filled cards. Content adapts
-  to its natural length; quotations are never cropped or rotated in a carousel.
-- Primary action: contact by email. Secondary: CV and selected work.
-- Existing orange becomes a darker text accent on light surfaces for contrast.
-- Typography and spacing must work with the real quotations at mobile widths,
-  without horizontal overflow, hidden text or a dependency on entrance effects.
+Generous margins and open columns leave room for full quotations. A night match
+gives PLAYGRND its own place on the page. A reader can jump straight to the
+moment a goal was scored.
 
-## Projects direction
+## Colors
 
-- Active products use open rows with a short introduction, personal
-  contribution, technical stack and current screenshots. Desktop keeps copy left
-  and image right; mobile stacks the image above the copy.
-- HILLS Lab is presented as the four-person studio, separately from products.
-  Earlier experiments are explicitly archived, without a live-site invitation.
-- Case studies share the homepage's Source Sans 3 and orange accent. Product
-  workflows, contribution, architecture and engineering choices use open
-  sections rather than card grids. Each product has its own workflow heading.
-- Screenshots have explicit dimensions and descriptive alternatives. Content and
-  navigation remain usable in server-rendered HTML without entrance effects.
+Cobalt links and the dot in the hp mark connect the typography to the portrait.
+Warm white paper carries near-black text. Dark mode uses charcoal, pale type and
+lighter blue links. A solid blue action retains white lettering in both themes.
+Give keyboard focus a visible outline in either theme.
 
-## About and CV
+**Product identity.** Keep lime inside PLAYGRND artwork, its wordmark and its
+investor action.
 
-About and CV now share Source Sans 3 and the homepage's neutral/orange palette.
-About uses a personal introduction with the existing portrait, short work and
-career sections, and everyday interests. Personal Memoato data is available in a
-native disclosure with its retrieval date, rather than leading the page.
+## Typography
 
-CV puts experience before skills. Roles use a date column and readable text,
-with plain technology lists instead of chips. The professional summary is always
-visible and uses the full content width. Every original recommendation remains
-visible in full, with attribution and source links. Regular and ATS PDF
-downloads are directly available; both still use the canonical CV JSON and
-existing generators.
+Use self-hosted Manrope for titles and navigation. Include the Latin Extended
+subset for Pavlinović. The mobile name scales from 3rem to 4.75rem with a
+smaller rule below 370px. Source Sans 3 carries the body, roles and quotations.
+Reserve monospaced text for code and compact technical lists. The PLAYGRND
+wordmark uses heavy Rubik at a nine-degree slant. Barlow Condensed italic sets
+the replay cover headline.
 
-## Blog
+## Layout
 
-The blog follows the same Source Sans 3, neutral surfaces and orange accent.
-Three existing featured notes lead an open layout; the remaining notes use
-chronological rows with absolute dates. Native GET search covers titles,
-descriptions and tags, with a clear empty state and no JavaScript dependency.
-Section headings use small accent-colored uppercase text to distinguish them
-from article titles. Article metadata includes the existing total view count.
+The outer frame grows to 70rem. The fixed header is 5rem tall on desktop. Allow
+for its height when following a fragment. The introduction pairs a slightly
+wider text column with the portrait. At 700px and below the portrait comes first
+and the six company marks occupy two rows. At 767px and below the match image
+sits above the copy and the work rows become single columns.
 
-Articles use a bounded reading measure, proportional body text, visible list
-markers and quieter metadata. Code and wide tables scroll within their own
-containers on mobile. All authored HTML and existing Markdown endpoints remain
-unchanged. Like, copy-link and share actions have visible text labels.
+Desktop project entries place the image on the right. Small screens bring it
+above the text. In a prototype gallery, the desktop view spans both phone
+columns on small screens. Preserve image dimensions and descriptive
+alternatives.
 
-Route-specific styles use versioned filenames so a deployment cannot pair new
-HTML with an older cached stylesheet.
+## Elevation & Depth
 
-## Shared navigation and sharing
+Use fine horizontal rules between employers, projects and articles. The
+portrait's ink and torn edge belong to the artwork. A directional dark overlay
+keeps text readable over the pitch. On narrow screens the text has its own solid
+background. Body copy and links are present before hydration. Respect reduced
+motion.
 
-The mobile menu uses a native modal dialog for keyboard focus containment,
-Escape dismissal and focus return. It closes when switching to desktop width. A
-skip link leads to the main landmark; active route links are marked in SSR.
-Without JavaScript, mobile navigation remains available as ordinary links.
-Chrome buttons have 44px targets and focus indicators use the accessible darker
-orange in light mode. Theme initialization and switching also work when browser
-storage is unavailable.
+## Shapes
 
-Versioned 1200×630 PNG social images share the approved dark canvas, Source Sans
-3 and warm orange. Main pages have distinct previews; project previews include
-their existing screenshots where available. Article-specific covers stay intact,
-with the new blog image replacing the old generic fallback. The generator lives
-in `scripts/generate-social-images.mjs`; it uses the existing portrait and
-product assets and the same OFL font. Image metadata is shared across routes.
+Buttons have slightly rounded corners. The larger match photograph can carry a
+wider radius, while product captures use a close-fitting outline. The replay
+control is a capsule with a round play icon. Leave the portrait silhouette open.
 
-CV recommendations continue reading from the canonical JSON. Authored blog text
-is preserved.
+## Components
 
-## Article reading tools — 19 October 2026
+### Navigation and contact
 
-Articles have a sticky contents rail on the right at desktop widths. On smaller
-screens the same links remain openly visible before the article; avoid dropdowns
-and disclosure triangles for ordinary content. Use two columns only when width
-permits. The current section uses the existing orange and an underline, without
-copying another author's visual motifs or typography.
+Use the compact hp mark as the home link. Preserve the skip link, visible route
+state, theme switch and 44px navigation targets. The native mobile dialog
+contains keyboard focus, closes with Escape, returns focus to the trigger and
+dismisses at desktop width. Without JavaScript, expose ordinary links. Theme
+selection still works if browser storage is unavailable.
 
-Stable h2/h3 anchors are added to rendered HTML only; the authored source and
-Markdown exports stay intact. Section links work without JavaScript. Reading
-progress appears only when measured in the browser, reaches completion when the
-article's end is visible, and, once the article body reaches the reading line,
-uses a fixed progress strip below mobile navigation with a visible percentage.
-This strip lives in the header layer so it cannot be obscured by it. Mobile
-pages and navigation use the full viewport width without decorative side
-borders. The shared dark palette uses a cool charcoal canvas (#191d21) and
-lighter muted text, retaining the existing light theme and orange identity.
+The filled action opens an email. The outlined action opens the CV. In the
+PLAYGRND feature the lime action leads to the English investor pitch. Keep the
+investment email separate from general contact.
 
-## Sharing and article previews — 19 October 2026
+### Work, projects and CV
 
-Sharing uses ordinary X, LinkedIn and email links. Desktop shows a single
-vertical action list with icons in the reading rail; mobile keeps its single
-action list below the article. Each contents entry offers an always-visible
-copy-section-link action. Keep the approved mobile progress strip unchanged. No
-dropdowns or copied reference motifs.
+Present work and the signed recommendation together. Keep the matching company
+mark, name, job title and source link. Use plain technical lists. Distinguish
+products from the studio and archived experiments. On a case study, describe who
+built the product, its workflow, architecture and key decisions. Label prototype
+screenshots above the gallery and link to each full image.
 
-Copy link and Copy Markdown enhance the static links after hydration. Markdown
-copies the complete existing export, starting the asynchronous clipboard write
-inside the click for Safari. Clipboard rejection exposes selectable text; a
-failed Markdown fetch offers the existing export link and retry. Likes keep the
-existing endpoint and counts, with loading and error feedback.
+Show experience before skills on the CV. Keep the summary, all six complete
+recommendations and both PDF download links. Their data comes from
+`data/cv.json`. About keeps personal details, career and interests together.
+Show retrieval dates with optional statistics in a native disclosure.
 
-Generic article previews have original 1200×630 charcoal/orange title cards,
-content-hashed filenames and a generated manifest. Five authored covers retain
-their URLs, now with measured dimensions and MIME types. A new or retitled note
-uses the valid shared fallback until its title card is generated. Regenerate
-with `deno run -A scripts/generate-article-social-images.mjs` after publishing
-or retitling; generation checks the actual rendered width of every title line.
+### Writing and article tools
 
-Sharing QA refinement: do not repeat the desktop sharing block at the end of a
-note or place a second Markdown action in the header. The original Markdown
-endpoint and alternate metadata remain; a no-JavaScript export link is available
-inside sharing. At the article end the final contents entry becomes active even
-when a short closing section cannot reach the top reading line.
+Keep three featured notes followed by dated rows. Native GET search covers
+titles, descriptions and tags, including an empty state without JavaScript. Use
+a bounded reading measure, visible list markers, and locally scrolling code and
+tables. Preserve authored HTML, Markdown exports and public view counts.
 
-## Connections between notes — 19 October 2026
+Add stable h2 and h3 anchors at render time. The desktop rail contains the
+outline and progress. Pin it only if it fits beneath the actual header. Recheck
+on resize, zoom, and copy fallbacks. Otherwise scroll with the page and show
+measured progress beneath the header. At the end activate the final section and
+reach completion when the article ends. Mobile shows the outline before the
+article. Each section retains a visible copy-link action.
 
-Article topics link to the existing server-rendered archive search. After the
-article actions, up to two editorially selected notes appear as open title rows
-with publication dates and reading times. Keep these outside the measured
-article body so completion and the closing section remain accurate. The homepage
-already provides selected writing and a direct archive link; preserve it.
+Keep X, LinkedIn, email, copy and Markdown actions together once below the
+article. Start the clipboard write within the click. Offer selectable text or a
+download and retry on failure. Preserve like counts and loading and error
+feedback. Show up to two editorially related articles outside the measured body.
+Topics link to archive search. Archived notes retain direct URLs.
 
-Connections live in `data/related-articles.json` and should be reviewed when a
-note is published. Do not fill a new article with arbitrary recommendations or
-matches based only on broad AI tags. Archived meta posts remain accessible by
-direct URL but stay outside archive discovery and recommendations.
+### Social previews
 
-## Reading rail on short windows — 19 October 2026
+Run `deno run -A scripts/generate-social-images.mjs` for the icons and versioned
+1200×630 page covers. The PLAYGRND cover pairs a short replay headline with the
+number 10 under floodlights. Keep both legible at thumbnail size.
+`deno run -A scripts/generate-article-social-images.mjs` updates the article
+manifest and content-hashed title images after publishing or retitling. Preserve
+authored covers, dimensions, MIME types and the generic fallback.
 
-Sharing now lives once below the article on every screen, keeping the approved
-vertical icon-and-label actions. The desktop rail contains only the outline and
-reading progress. It has no height cap or internal scrolling, including before
-hydration. Pin it only when its measured content fits below the actual header;
-resize, text zoom, copying fallbacks and longer outlines must recheck that fit.
-If it cannot fit, let it move with the page and show progress below the fixed
-header once reading starts. The mobile full-width flow remains unchanged.
+## Do's and Don'ts
+
+- Pair each engineering claim with the relevant work or source.
+- Show a date and unit with public product figures.
+- Keep the goal replay, pitch and email independently accessible.
+- Don't crop recommendations or hide them in a carousel.
+- Don't add a coloured ring around the portrait.
+- Don't present prototype scores as live results.

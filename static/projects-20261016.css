@@ -6,22 +6,19 @@
   src: url("/fonts/source-sans-3-latin-wght-normal.woff2") format("woff2");
 }
 .projects-profile {
-  --project-accent: #9d4310;
+  --project-accent: var(--accent);
   font-family: "Source Sans 3", sans-serif;
   font-size: 1.25rem;
   line-height: 1.55;
-}
-.dark .projects-profile {
-  --project-accent: #ffae6e;
 }
 .projects-profile :is(h1, h2, h3, p, figure, dl, ol, ul) {
   margin: 0;
 }
 .projects-profile :is(h1, h2, h3) {
-  font-family: "Source Sans 3", sans-serif;
+  font-family: var(--font-display);
   color: var(--ink);
-  font-weight: 600;
-  letter-spacing: -0.025em;
+  font-weight: 750;
+  letter-spacing: -0.034em;
 }
 .projects-profile h1 {
   font-size: clamp(2.75rem, 5.5vw, 4.5rem);
@@ -262,6 +259,43 @@
   color: var(--ink-muted);
   font-size: 1rem;
 }
+.project-prototype img {
+  aspect-ratio: auto;
+}
+.project-prototype span, .project-screens span {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.975rem;
+  font-weight: 600;
+  color: var(--ink);
+  padding-block: 0.65rem;
+}
+.project-prototype span {
+  justify-content: space-between;
+  padding-inline: 1rem;
+}
+.project-preview figcaption {
+  padding: 0 0 1.25rem;
+}
+.project-preview figcaption h2 {
+  color: var(--ink);
+  margin-bottom: 0.35rem;
+  font-size: 1.4rem;
+  font-family: var(--font-display);
+  font-weight: 800;
+}
+.project-screens {
+  display: grid;
+  grid-template-columns: minmax(0, 3.2fr) repeat(2, minmax(0, 1fr));
+  gap: clamp(0.75rem, 1.65vw, 1.5rem);
+}
+.project-screens svg {
+  width: 1rem;
+}
+.project-screens a:hover span, .project-prototype:hover span {
+  color: var(--accent);
+}
 .project-case-split {
   display: grid;
   grid-template-columns: minmax(0, 0.65fr) minmax(0, 1.35fr);
@@ -368,6 +402,12 @@
   }
   .project-name-row h2 {
     font-size: 2rem;
+  }
+  .project-screens {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .project-screens a:first-child {
+    grid-column: 1 / -1;
   }
   .project-case-split {
     grid-template-columns: minmax(0, 0.6fr) minmax(0, 1.4fr);

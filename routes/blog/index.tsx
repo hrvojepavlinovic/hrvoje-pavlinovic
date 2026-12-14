@@ -60,7 +60,7 @@ export default function BlogPage({ data }: PageProps<BlogPageData>) {
     <>
       <Head>
         <title>{title}</title>
-        <link rel="stylesheet" href="/blog-20261016-v2.css" />
+        <link rel="stylesheet" href="/blog-20261016-v2.css?v=20261214" />
         <link
           rel="preload"
           href="/fonts/source-sans-3-latin-wght-normal.woff2"

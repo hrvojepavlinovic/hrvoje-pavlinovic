@@ -1,3 +1,4 @@
+import Arrow from "../components/ProjectArrow.tsx";
 import Recommendation from "../components/Recommendation.tsx";
 import { trackEvent } from "../utils/track.ts";
 import { renderTemplateWithComponents } from "../utils/contentTokens.tsx";
@@ -27,33 +28,6 @@ const handleTrackedLink = (target: string) => {
   trackEvent({ type: "click", clickType: "link", target });
 };
 
-function Arrow({ diagonal = false }: { diagonal?: boolean }) {
-  return (
-    <svg
-      width="20"
-      height="20"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      stroke-width="1.6"
-      stroke-linecap="round"
-      stroke-linejoin="round"
-      aria-hidden="true"
-    >
-      <path d={diagonal ? "M6 18 18 6M6 6h12v12" : "M4 12h16m-6-6 6 6-6 6"} />
-    </svg>
-  );
-}
-
-const referenceOrder = [
-  "Rimac Automobili",
-  "ReneVerse",
-  "Tilt",
-  "Povio",
-  "Profico",
-  "Ericsson Nikola Tesla",
-];
-
 export default function HomePage({
   data,
   memoatoStats,
@@ -74,9 +48,6 @@ export default function HomePage({
     notation: "compact",
     maximumFractionDigits: 1,
   });
-  const orderedReferences = [...references].sort((a, b) =>
-    referenceOrder.indexOf(a.company) - referenceOrder.indexOf(b.company)
-  );
   const snapshotDate = dateFormatter.format(new Date(aiUsage.generatedAt));
   const snapshotStale = Date.now() - Date.parse(aiUsage.generatedAt) >
     2 * 24 * 60 * 60 * 1000;
@@ -88,144 +59,294 @@ export default function HomePage({
     category.year !== null && Number.isFinite(category.year)
   );
 
+  const teams = data.teams.flatMap((team) => {
+    const reference = references.find((ref) => ref.company === team.company);
+    return reference ? [{ ...team, reference }] : [];
+  });
+  const { feature, memoato } = data;
   return (
     <div class="site-canvas home-profile">
       <div class="home-content">
         <section class="home-intro" aria-labelledby="home-title">
-          <div class="home-intro-copy">
-            <h1 id="home-title">
-              {data.title.split("\n").map((line) => (
-                <span key={line}>{`${line} `}</span>
-              ))}
-            </h1>
-            <div class="home-intro-description">
-              {data.heroParagraphs.map((paragraph) => (
-                <p key={paragraph}>{renderTemplateWithComponents(paragraph)}</p>
-              ))}
-            </div>
+          <h1 id="home-title">
+            {data.title.split("\n").map((line, i) => (
+              <span key={line}>{i > 0 && " "}{line}</span>
+            ))}
+          </h1>
+          <div class="home-portrait">
+            <img
+              src={data.avatar.src}
+              srcSet={`${data.avatar.small} 500w, ${data.avatar.src} 1000w`}
+              sizes="(max-width: 700px) 57vw, (max-width: 1200px) 39vw, 440px"
+              alt={data.avatar.alt}
+              width="1000"
+              height="1000"
+              loading="eager"
+            />
+          </div>
+          <div class="home-copy">
+            <p class="home-role">{renderTemplateWithComponents(data.role)}</p>
+            {data.heroParagraphs.map((text) => <p key={text}>{text}</p>)}
             <div class="home-actions">
-              {data.ctaLinks.slice(0, 2).map((cta) => (
+              {data.ctaLinks.map((cta) => (
                 <a
                   key={cta.href}
                   href={cta.href}
-                  class={cta.variant === "primary"
-                    ? "home-contact"
-                    : "home-link"}
+                  class={`home-button ${cta.variant}`}
                   onClick={() => handleTrackedLink(cta.trackingTarget)}
                 >
-                  {cta.label}
-                  <Arrow />
-                </a>
-              ))}
-            </div>
-            <div class="home-socials" aria-label="Social profiles">
-              {data.socialLinks.filter((link) =>
-                link.trackingTarget !== "email"
-              )
-                .map((link) => (
-                  <a
-                    key={link.href}
-                    href={link.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={() =>
-                      handleTrackedLink(link.trackingTarget ?? link.label)}
-                  >
+                  {cta.variant === "secondary" && (
                     <svg
+                      width="18"
+                      height="18"
                       viewBox="0 0 24 24"
-                      width="16"
-                      height="16"
-                      fill="currentColor"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
                       aria-hidden="true"
                     >
-                      <path d={link.icon} />
+                      <path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2ZM14 2v6h5M8 12h7M8 16h6" />
                     </svg>
-                    {link.label === "X (Twitter)" ? "X" : link.label}
-                  </a>
-                ))}
+                  )}
+                  {cta.label}
+                  {cta.variant === "primary" && <Arrow diagonal />}
+                </a>
+              ))}
+              <span class="home-location">
+                <svg
+                  width="17"
+                  height="17"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+                  <circle cx="12" cy="10" r="2.65" />
+                </svg>
+                {data.location}
+              </span>
             </div>
           </div>
-          <img
-            class="home-portrait"
-            src="/pfptbs.png"
-            alt={data.avatar.alt}
-            width="512"
-            height="512"
-            loading="eager"
-            decoding="async"
-          />
+        </section>
+
+        <nav
+          class="home-teams"
+          aria-label="Jump to work and recommendations by company"
+        >
+          <span>Worked with</span>
+          {teams.map(({ id, company, reference }) => (
+            <a
+              key={id}
+              href={`#work-${id}`}
+              aria-label={`My work at ${company} and recommendation from ${reference.person}`}
+              onClick={() => handleTrackedLink(`home-team-${id}`)}
+            >
+              <img src={reference.logo} alt={company} height="32" width="118" />
+            </a>
+          ))}
+        </nav>
+
+        <section
+          id="playgrnd"
+          class="home-feature"
+          aria-labelledby="playgrnd-title"
+        >
+          <div class="feature-photo">
+            <img
+              class="feature-field"
+              src={feature.image}
+              width="1774"
+              height="887"
+              alt=""
+            />
+            <div class="feature-story">
+              <h2 id="playgrnd-title">
+                <a
+                  href="https://playgrnd.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => handleTrackedLink("home-live-playgrnd")}
+                >
+                  <img
+                    src="/projects/playgrnd-2030.svg"
+                    width="42"
+                    height="36"
+                    alt=""
+                  />
+                  <span>{feature.name}</span>
+                  <Arrow diagonal />
+                </a>
+              </h2>
+              <p>{feature.intro}</p>
+              <p>{feature.business}</p>
+              <div class="feature-actions">
+                <a
+                  href={feature.pitch}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="home-button pitch-link"
+                  onClick={() => handleTrackedLink("playgrnd-investor-pitch")}
+                >
+                  Investor pitch<Arrow diagonal />
+                </a>
+                <a
+                  href={feature.email}
+                  class="home-link"
+                  onClick={() => handleTrackedLink("playgrnd-investor-contact")}
+                >
+                  Discuss investing<Arrow diagonal />
+                </a>
+              </div>
+            </div>
+            <a
+              class="feature-replay"
+              href={feature.goal}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => handleTrackedLink("playgrnd-watch-goal")}
+            >
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 32 32"
+                aria-hidden="true"
+              >
+                <circle cx="16" cy="16" r="16" fill="white" />
+                <path d="M13 10.5v11l9-5.5Z" fill="#121419" />
+              </svg>
+              {feature.goalLabel}
+            </a>
+          </div>
+          <div class="feature-facts">
+            <p>
+              <strong>{numberFormatter.format(feature.matches)}</strong>{" "}
+              matches and{" "}
+              <strong>{numberFormatter.format(feature.players)}</strong>{" "}
+              player records as of{" "}
+              <time dateTime={feature.asOf}>
+                {dateFormatter.format(new Date(feature.asOf))}
+              </time>. In{" "}
+              {feature.viewMonth}, the app and our social channels had{" "}
+              <strong>{numberFormatter.format(feature.views)}</strong>{" "}
+              views combined.
+            </p>
+            <div class="feature-sources">
+              <a
+                href={feature.stats}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => handleTrackedLink("playgrnd-stats")}
+              >
+                Public stats<Arrow diagonal />
+              </a>
+              <a
+                href={feature.match}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => handleTrackedLink("playgrnd-match")}
+              >
+                Match sheet<Arrow diagonal />
+              </a>
+              <a
+                href="/projects/playgrnd"
+                onClick={() => handleTrackedLink("home-project-PLAYGRND")}
+              >
+                How I built it<Arrow />
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section
+          id="work"
+          class="home-section home-work"
+          aria-labelledby="home-work-title"
+        >
+          <div class="home-section-heading" id="recommendations">
+            <h2 id="home-work-title">Work &amp; references</h2>
+            <a
+              class="home-link"
+              href="/cv"
+              onClick={() => handleTrackedLink("home-work-cv")}
+            >
+              Full CV<Arrow />
+            </a>
+          </div>
+          {teams.map((team) => (
+            <article id={`work-${team.id}`} key={team.id} class="home-team">
+              <div class="team-story">
+                <a
+                  class="recommendation-brand"
+                  href={team.reference.companyUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() =>
+                    handleTrackedLink(`recommendation-company-${team.company}`)}
+                >
+                  <img
+                    src={team.reference.logo}
+                    width="120"
+                    height="30"
+                    loading="lazy"
+                    alt={team.company}
+                  />
+                </a>
+                <h3>{team.headline}</h3>
+                <p>{team.detail}</p>
+              </div>
+              <Recommendation
+                reference={team.reference}
+                showCompany={false}
+                onTrack={handleTrackedLink}
+              />
+            </article>
+          ))}
         </section>
 
         <section
           id="selected-work"
-          class="home-section home-work"
-          aria-labelledby="home-work-title"
+          class="home-section home-project"
+          aria-labelledby="home-project-title"
         >
-          <div class="home-section-heading">
-            <div>
-              <h2 id="home-work-title">My own projects</h2>
+          <a
+            class="home-project-image"
+            href={memoato.href}
+            onClick={() => handleTrackedLink("home-project-Memoato")}
+          >
+            <img
+              src={memoato.image}
+              alt={memoato.imageAlt}
+              width={memoato.width}
+              height={memoato.height}
+              loading="lazy"
+              decoding="async"
+            />
+          </a>
+          <div>
+            <h2 id="home-project-title">{memoato.name}</h2>
+            <p>{memoato.description}</p>
+            <div class="home-actions">
+              <a
+                href={memoato.href}
+                class="home-link"
+                onClick={() => handleTrackedLink("home-project-Memoato")}
+              >
+                How it works<Arrow />
+              </a>
+              <a
+                href="/projects"
+                class="home-link"
+                onClick={() => handleTrackedLink("home-projects")}
+              >
+                All projects<Arrow />
+              </a>
             </div>
-            <a
-              class="home-link"
-              href="/projects"
-              onClick={() => handleTrackedLink("home-projects")}
-            >
-              All projects<Arrow />
-            </a>
-          </div>
-          <div class="home-project-grid">
-            {data.selectedWork.map((project) => (
-              <article key={project.name}>
-                <a
-                  class="home-project-image"
-                  href={project.href}
-                  onClick={() =>
-                    handleTrackedLink(`home-project-${project.name}`)}
-                >
-                  <img
-                    src={project.image}
-                    alt={project.imageAlt}
-                    width={project.width}
-                    height={project.height}
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </a>
-                <h3>
-                  <a
-                    href={project.href}
-                    onClick={() =>
-                      handleTrackedLink(`home-project-${project.name}`)}
-                  >
-                    {project.name}
-                    <Arrow diagonal />
-                  </a>
-                </h3>
-                <p>{project.description}</p>
-                <small>{project.detail}</small>
-              </article>
-            ))}
-          </div>
-        </section>
-
-        <section
-          id="recommendations"
-          class="home-section home-recommendations"
-          aria-labelledby="home-recommendations-title"
-        >
-          <div class="home-section-heading">
-            <div>
-              <h2 id="home-recommendations-title">People I’ve worked with.</h2>
-            </div>
-          </div>
-          <div class="recommendations-grid">
-            {orderedReferences.map((reference) => (
-              <Recommendation
-                key={reference.company}
-                reference={reference}
-                onTrack={handleTrackedLink}
-              />
-            ))}
           </div>
         </section>
 
@@ -234,10 +355,7 @@ export default function HomePage({
           aria-labelledby="home-writing-title"
         >
           <div class="home-section-heading">
-            <div>
-              <h2 id="home-writing-title">From my notebook</h2>
-              <p>Software, family and local sport.</p>
-            </div>
+            <h2 id="home-writing-title">Writing</h2>
             <a
               class="home-link"
               href="/blog"
@@ -278,14 +396,14 @@ export default function HomePage({
           aria-labelledby="home-personal-title"
         >
           <div>
-            <h2 id="home-personal-title">Away from the keyboard.</h2>
+            <h2 id="home-personal-title">Off the clock</h2>
             <p>{data.personalNote}</p>
             <a
               class="home-link"
               href="/about"
               onClick={() => handleTrackedLink("home-about")}
             >
-              A little more about me<Arrow />
+              More about me<Arrow />
             </a>
           </div>
           <div class="home-personal-data">
@@ -348,7 +466,7 @@ export default function HomePage({
               <summary>Codex usage · {snapshotDate}</summary>
               <p class="home-data-note">
                 Manually updated snapshot.{snapshotStale
-                  ? " This is historical data, not a live activity counter."
+                  ? " This is a historical record."
                   : ""}
               </p>
               {allTimeUsage && (
@@ -367,7 +485,8 @@ export default function HomePage({
           class="home-contact-close home-section"
           aria-labelledby="home-contact-title"
         >
-          <h2 id="home-contact-title">Write to me</h2>
+          <h2 id="home-contact-title">Get in touch</h2>
+          <p>{data.contact}</p>
           <a
             href="mailto:hrvoje@pavlinovic.com"
             class="home-email"

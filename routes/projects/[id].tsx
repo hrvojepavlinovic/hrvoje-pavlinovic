@@ -1,3 +1,4 @@
+import home from "../../data/home.json" with { type: "json" };
 import SocialImage, { socialImageUrl } from "../../components/SocialImage.tsx";
 import { Handlers, PageProps } from "$fresh/server.ts";
 import { Head } from "$fresh/runtime.ts";
@@ -24,7 +25,7 @@ export const handler: Handlers<Project> = {
 
 export default function ProjectPage({ data: project }: PageProps<Project>) {
   const study = project.caseStudy;
-  const title = `${project.name} — Hrvoje Pavlinovic`;
+  const title = `${project.name} | Hrvoje Pavlinović`;
   const canonicalUrl = `${SITE_URL}/projects/${project.id}`;
   const imageUrl = socialImageUrl(`project-${project.id}`);
   const isArchived = project.status === "sunsetted";
@@ -33,7 +34,7 @@ export default function ProjectPage({ data: project }: PageProps<Project>) {
     <>
       <Head>
         <title>{title}</title>
-        <link rel="stylesheet" href="/projects-20261016.css" />
+        <link rel="stylesheet" href="/projects-20261016.css?v=20261214" />
         <link
           rel="preload"
           href="/fonts/source-sans-3-latin-wght-normal.woff2"
@@ -59,7 +60,9 @@ export default function ProjectPage({ data: project }: PageProps<Project>) {
         <meta name="twitter:url" content={canonicalUrl} />
         <SocialImage
           src={imageUrl}
-          alt={`${project.name} — a project by Hrvoje Pavlinovic`}
+          alt={project.id === "playgrnd"
+            ? "PLAYGRND. Local football on replay. Built by Hrvoje Pavlinović."
+            : `${project.name} by Hrvoje Pavlinović`}
         />
       </Head>
       <div class="site-canvas projects-profile">
@@ -89,27 +92,82 @@ export default function ProjectPage({ data: project }: PageProps<Project>) {
                   <ProjectArrow diagonal />
                 </a>
               )}
-              <a href="mailto:hrvoje@pavlinovic.com" class="project-link">
-                Discuss a project<ProjectArrow />
-              </a>
+              {project.id === "playgrnd"
+                ? (
+                  <>
+                    <a
+                      href={home.feature.pitch}
+                      class="project-link"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Investor pitch<ProjectArrow diagonal />
+                    </a>
+                    <a href={home.feature.email} class="project-link">
+                      Discuss investing<ProjectArrow diagonal />
+                    </a>
+                  </>
+                )
+                : (
+                  <a href="mailto:hrvoje@pavlinovic.com" class="project-link">
+                    Discuss a project<ProjectArrow />
+                  </a>
+                )}
             </div>
           </header>
 
-          {project.screenshot && (
-            <figure class="project-case-image">
-              <img
-                src={project.screenshot.src}
-                srcSet={project.screenshot.srcSet}
-                sizes="(max-width: 1152px) calc(100vw - 4rem), 1024px"
-                alt={project.screenshot.alt}
-                width={project.screenshot.width}
-                height={project.screenshot.height}
-                loading="eager"
-                decoding="async"
-              />
-              <figcaption>{project.screenshot.caption}</figcaption>
-            </figure>
-          )}
+          {project.screenshot && (project.prototype
+            ? (
+              <figure class="project-case-image project-preview">
+                <figcaption>
+                  <h2>{project.prototype.title}</h2>
+                  <p>{project.prototype.note}</p>
+                </figcaption>
+                <div class="project-screens">
+                  {[project.screenshot, ...project.prototype.screens].map((
+                    screen,
+                  ) => (
+                    <a
+                      key={screen.src}
+                      href={screen.src}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Open full-size ${screen.caption} preview`}
+                    >
+                      <img
+                        src={screen.src}
+                        srcSet={screen.srcSet}
+                        sizes={screen.srcSet
+                          ? "(max-width: 740px) 92vw, (max-width: 1152px) 59vw, 615px"
+                          : undefined}
+                        alt={screen.alt}
+                        width={screen.width}
+                        height={screen.height}
+                        decoding="async"
+                      />
+                      <span>
+                        {screen.caption} <ProjectArrow diagonal />
+                      </span>
+                    </a>
+                  ))}
+                </div>
+              </figure>
+            )
+            : (
+              <figure class="project-case-image">
+                <img
+                  src={project.screenshot.src}
+                  srcSet={project.screenshot.srcSet}
+                  sizes="(max-width: 1152px) calc(100vw - 4rem), 1024px"
+                  alt={project.screenshot.alt}
+                  width={project.screenshot.width}
+                  height={project.screenshot.height}
+                  loading="eager"
+                  decoding="async"
+                />
+                <figcaption>{project.screenshot.caption}</figcaption>
+              </figure>
+            ))}
 
           <section
             class="project-section project-case-split"

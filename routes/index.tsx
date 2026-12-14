@@ -16,7 +16,10 @@ import {
 import { calculateReadingTime } from "../utils/blog.ts";
 import { summarizeAIUsage } from "../utils/aiUsage.ts";
 
-const homeData = homeDataJson as HomeData;
+const homeData: HomeData = {
+  ...homeDataJson,
+  ctaLinks: homeDataJson.ctaLinks as HomeData["ctaLinks"],
+};
 const aiUsageSnapshot = aiUsageJson as AIUsageSnapshot;
 const latestArticles = (blogDataJson.articles as BlogArticle[])
   .toSorted((a, b) =>
@@ -65,9 +68,9 @@ export default function Home({ data }: PageProps<HomeRouteData>) {
     <>
       <Head>
         {/* Primary Meta Tags */}
-        <title>Hrvoje Pavlinovic</title>
-        <meta name="title" content="Hrvoje Pavlinovic" />
-        <link rel="stylesheet" href="/home-20261016.css?v=20261130" />
+        <title>{homeData.metaTitle}</title>
+        <meta name="title" content={homeData.metaTitle} />
+        <link rel="stylesheet" href="/home-20261214.css" />
         <link rel="stylesheet" href="/recommendations.css" />
         <link
           rel="preload"
@@ -78,26 +81,26 @@ export default function Home({ data }: PageProps<HomeRouteData>) {
         />
         <meta
           name="description"
-          content="Personal notes and projects from Hrvoje Pavlinović in Split, on family, software and local sport."
+          content={homeData.description}
         />
         <meta
           name="keywords"
           content="Hrvoje Pavlinovic, senior backend engineer, backend systems, TypeScript, Node.js, AWS, PostgreSQL, live commerce, payments, logistics, product engineering"
         />
-        <meta name="author" content="Hrvoje Pavlinovic" />
+        <meta name="author" content={homeData.name} />
         <meta name="robots" content="index, follow" />
         <meta name="language" content="English" />
 
         {/* Open Graph / Facebook */}
         <meta property="og:type" content="profile" />
         <meta property="og:url" content="https://hrvoje.pavlinovic.com" />
-        <meta property="og:title" content="Hrvoje Pavlinovic" />
+        <meta property="og:title" content={homeData.metaTitle} />
         <meta
           property="og:description"
-          content="Personal notes and projects from Hrvoje Pavlinović in Split, on family, software and local sport."
+          content={homeData.description}
         />
 
-        <meta property="og:site_name" content="Hrvoje Pavlinovic" />
+        <meta property="og:site_name" content={homeData.name} />
         <meta property="profile:first_name" content="Hrvoje" />
         <meta property="profile:last_name" content="Pavlinovic" />
         <meta property="profile:username" content="0xhp10" />
@@ -106,10 +109,10 @@ export default function Home({ data }: PageProps<HomeRouteData>) {
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:site" content="@0xhp10" />
         <meta name="twitter:creator" content="@0xhp10" />
-        <meta name="twitter:title" content="Hrvoje Pavlinovic" />
+        <meta name="twitter:title" content={homeData.metaTitle} />
         <meta
           name="twitter:description"
-          content="Personal notes and projects from Hrvoje Pavlinović in Split, on family, software and local sport."
+          content={homeData.description}
         />
 
         {/* Canonical URL */}
@@ -125,16 +128,15 @@ export default function Home({ data }: PageProps<HomeRouteData>) {
               "@type": "Person",
               "name": "Hrvoje Pavlinovic",
               "alternateName": "@0xhp10",
-              "description":
-                "Personal notes and projects from Hrvoje Pavlinović in Split, on family, software and local sport.",
-              "image": "https://hrvoje.pavlinovic.com/pfptbs.png",
+              "description": homeData.description,
+              "image": `https://hrvoje.pavlinovic.com${homeData.avatar.src}`,
               "url": "https://hrvoje.pavlinovic.com",
               "sameAs": [
-                "https://twitter.com/0xhp10",
-                "https://github.com/hrvoje-pavlinovic",
+                "https://x.com/0xhp10",
+                "https://github.com/hrvojepavlinovic",
                 "https://linkedin.com/in/hpavlino",
               ],
-              "jobTitle": "Software Engineer",
+              "jobTitle": "Senior Backend Engineer",
               "knowsAbout": [
                 "Software Engineering",
                 "Backend Systems",
@@ -146,16 +148,16 @@ export default function Home({ data }: PageProps<HomeRouteData>) {
                 "Payments",
                 "Logistics",
               ],
-              "foundingLocation": {
+              "workLocation": {
                 "@type": "Place",
-                "name": "Croatia",
+                "name": homeData.location,
               },
             }),
           }}
         />
         <SocialImage
           src={socialImageUrl("home")}
-          alt="Hrvoje Pavlinovic — Senior Backend & Product Engineer"
+          alt={homeData.metaTitle}
         />
       </Head>
 

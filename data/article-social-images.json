@@ -1,8 +1,16 @@
 {
+  "building-with-ai-and-staying-close-to-users": {
+    "source": "https://hrvoje.pavlinovic.com/blog.png",
+    "title": "Building With AI and Staying Close to Users",
+    "src": "https://hrvoje.pavlinovic.com/social/articles/building-with-ai-and-staying-close-to-users-e634122ead.png",
+    "width": 1200,
+    "height": 630,
+    "mimeType": "image/png"
+  },
   "how-we-make-playgrnd-videos-ballr-follow-cam": {
     "source": "https://hrvoje.pavlinovic.com/blog.png",
     "title": "How We Make PLAYGRND Videos: Ballr, Follow Cam and Linked Goals",
-    "src": "https://hrvoje.pavlinovic.com/social/articles/how-we-make-playgrnd-videos-ballr-follow-cam-c542efbaf7.png",
+    "src": "https://hrvoje.pavlinovic.com/social/articles/how-we-make-playgrnd-videos-ballr-follow-cam-82902517c6.png",
     "width": 1200,
     "height": 630,
     "mimeType": "image/png"
@@ -10,7 +18,7 @@
   "the-small-model-that-knows-one-job": {
     "source": "https://hrvoje.pavlinovic.com/blog.png",
     "title": "The Small Model That Knows One Job",
-    "src": "https://hrvoje.pavlinovic.com/social/articles/the-small-model-that-knows-one-job-90803d9a5c.png",
+    "src": "https://hrvoje.pavlinovic.com/social/articles/the-small-model-that-knows-one-job-22d1d11b14.png",
     "width": 1200,
     "height": 630,
     "mimeType": "image/png"
@@ -18,7 +26,7 @@
   "every-useful-agent-eventually-needs-a-computer": {
     "source": "https://hrvoje.pavlinovic.com/blog.png",
     "title": "Every Useful Agent Eventually Needs a Computer",
-    "src": "https://hrvoje.pavlinovic.com/social/articles/every-useful-agent-eventually-needs-a-computer-32f7bc44fb.png",
+    "src": "https://hrvoje.pavlinovic.com/social/articles/every-useful-agent-eventually-needs-a-computer-977ab3cea9.png",
     "width": 1200,
     "height": 630,
     "mimeType": "image/png"
@@ -26,7 +34,7 @@
   "when-an-http-request-starts-carrying-money": {
     "source": "https://hrvoje.pavlinovic.com/blog.png",
     "title": "When an HTTP Request Starts Carrying Money",
-    "src": "https://hrvoje.pavlinovic.com/social/articles/when-an-http-request-starts-carrying-money-e366246e33.png",
+    "src": "https://hrvoje.pavlinovic.com/social/articles/when-an-http-request-starts-carrying-money-c9f0ab376d.png",
     "width": 1200,
     "height": 630,
     "mimeType": "image/png"
@@ -34,7 +42,7 @@
   "how-i-deliver-projects-overnight-at-tilt": {
     "source": "https://hrvoje.pavlinovic.com/blog.png",
     "title": "Notes on Overnight Software Delivery at Tilt",
-    "src": "https://hrvoje.pavlinovic.com/social/articles/how-i-deliver-projects-overnight-at-tilt-0e65e70bb5.png",
+    "src": "https://hrvoje.pavlinovic.com/social/articles/how-i-deliver-projects-overnight-at-tilt-53b4e8bbaf.png",
     "width": 1200,
     "height": 630,
     "mimeType": "image/png"
@@ -42,7 +50,7 @@
   "playgrnd-12-thread-ai-team": {
     "source": "https://hrvoje.pavlinovic.com/blog.png",
     "title": "I Gave PLAYGRND a 12-Thread AI Team",
-    "src": "https://hrvoje.pavlinovic.com/social/articles/playgrnd-12-thread-ai-team-7aafa69175.png",
+    "src": "https://hrvoje.pavlinovic.com/social/articles/playgrnd-12-thread-ai-team-c035aaf2df.png",
     "width": 1200,
     "height": 630,
     "mimeType": "image/png"
@@ -50,7 +58,7 @@
   "i-think-in-compressed-models": {
     "source": "https://hrvoje.pavlinovic.com/blog.png",
     "title": "I Think in Compressed Models",
-    "src": "https://hrvoje.pavlinovic.com/social/articles/i-think-in-compressed-models-393a2d83d3.png",
+    "src": "https://hrvoje.pavlinovic.com/social/articles/i-think-in-compressed-models-c18d2b16fd.png",
     "width": 1200,
     "height": 630,
     "mimeType": "image/png"
@@ -66,7 +74,7 @@
   "i-wanted-a-break-from-prompting-so-i-planted-some-trees": {
     "source": "https://hrvoje.pavlinovic.com/blog.png",
     "title": "I Wanted a Break From Prompting, So I Planted Some Trees",
-    "src": "https://hrvoje.pavlinovic.com/social/articles/i-wanted-a-break-from-prompting-so-i-planted-some-trees-657be5990e.png",
+    "src": "https://hrvoje.pavlinovic.com/social/articles/i-wanted-a-break-from-prompting-so-i-planted-some-trees-c33db3f4d6.png",
     "width": 1200,
     "height": 630,
     "mimeType": "image/png"
@@ -74,7 +82,7 @@
   "how-far-can-one-hetzner-server-go": {
     "source": "https://hrvoje.pavlinovic.com/blog.png",
     "title": "How Far Can One Hetzner Server Go?",
-    "src": "https://hrvoje.pavlinovic.com/social/articles/how-far-can-one-hetzner-server-go-784240f8a8.png",
+    "src": "https://hrvoje.pavlinovic.com/social/articles/how-far-can-one-hetzner-server-go-bd2236a0c6.png",
     "width": 1200,
     "height": 630,
     "mimeType": "image/png"
@@ -82,7 +90,7 @@
   "when-one-server-is-not-enough": {
     "source": "https://hrvoje.pavlinovic.com/blog.png",
     "title": "When One Server Is Not Enough",
-    "src": "https://hrvoje.pavlinovic.com/social/articles/when-one-server-is-not-enough-b370ad4585.png",
+    "src": "https://hrvoje.pavlinovic.com/social/articles/when-one-server-is-not-enough-ab8fe02382.png",
     "width": 1200,
     "height": 630,
     "mimeType": "image/png"
@@ -90,7 +98,7 @@
   "one-man-company-server-setup": {
     "source": "https://hrvoje.pavlinovic.com/blog.png",
     "title": "How I'd Run a One-Person Internet Company on One Server",
-    "src": "https://hrvoje.pavlinovic.com/social/articles/one-man-company-server-setup-401371e24b.png",
+    "src": "https://hrvoje.pavlinovic.com/social/articles/one-man-company-server-setup-7d25e45f68.png",
     "width": 1200,
     "height": 630,
     "mimeType": "image/png"
@@ -98,7 +106,7 @@
   "memoato-pivot-trustworthy-context-product": {
     "source": "https://hrvoje.pavlinovic.com/blog.png",
     "title": "Why Memoato Is Becoming a Trustworthy Context Product",
-    "src": "https://hrvoje.pavlinovic.com/social/articles/memoato-pivot-trustworthy-context-product-512529a8b7.png",
+    "src": "https://hrvoje.pavlinovic.com/social/articles/memoato-pivot-trustworthy-context-product-030138b831.png",
     "width": 1200,
     "height": 630,
     "mimeType": "image/png"
@@ -106,7 +114,7 @@
   "reliable-context-for-ai-assisted-teams": {
     "source": "https://hrvoje.pavlinovic.com/blog.png",
     "title": "What Reliable Context for AI-Assisted Teams Actually Requires",
-    "src": "https://hrvoje.pavlinovic.com/social/articles/reliable-context-for-ai-assisted-teams-17c4b2376e.png",
+    "src": "https://hrvoje.pavlinovic.com/social/articles/reliable-context-for-ai-assisted-teams-25e329ce0f.png",
     "width": 1200,
     "height": 630,
     "mimeType": "image/png"
@@ -114,7 +122,7 @@
   "ambition-without-disappearing": {
     "source": "https://hrvoje.pavlinovic.com/blog.png",
     "title": "Ambition Without Disappearing",
-    "src": "https://hrvoje.pavlinovic.com/social/articles/ambition-without-disappearing-5ddcdeb8a7.png",
+    "src": "https://hrvoje.pavlinovic.com/social/articles/ambition-without-disappearing-c37002d07b.png",
     "width": 1200,
     "height": 630,
     "mimeType": "image/png"
@@ -122,7 +130,7 @@
   "testing-land-business-models-before-building": {
     "source": "https://hrvoje.pavlinovic.com/blog.png",
     "title": "Testing Land Business Models Before Building Too Much",
-    "src": "https://hrvoje.pavlinovic.com/social/articles/testing-land-business-models-before-building-21238ddad8.png",
+    "src": "https://hrvoje.pavlinovic.com/social/articles/testing-land-business-models-before-building-3289c4e1b4.png",
     "width": 1200,
     "height": 630,
     "mimeType": "image/png"
@@ -130,7 +138,7 @@
   "ai-coding-workflow-needs-runbook-layer": {
     "source": "https://hrvoje.pavlinovic.com/blog.png",
     "title": "Every AI Coding Workflow Needs a Runbook Layer",
-    "src": "https://hrvoje.pavlinovic.com/social/articles/ai-coding-workflow-needs-runbook-layer-9adfe4c40f.png",
+    "src": "https://hrvoje.pavlinovic.com/social/articles/ai-coding-workflow-needs-runbook-layer-8fd8c491b9.png",
     "width": 1200,
     "height": 630,
     "mimeType": "image/png"
@@ -138,7 +146,7 @@
   "agent-memory-needs-provenance-not-vibes": {
     "source": "https://hrvoje.pavlinovic.com/blog.png",
     "title": "Agent Memory Needs Provenance, Not Vibes",
-    "src": "https://hrvoje.pavlinovic.com/social/articles/agent-memory-needs-provenance-not-vibes-9be22e11ec.png",
+    "src": "https://hrvoje.pavlinovic.com/social/articles/agent-memory-needs-provenance-not-vibes-44d3267d93.png",
     "width": 1200,
     "height": 630,
     "mimeType": "image/png"
@@ -146,7 +154,7 @@
   "how-i-structure-context-for-coding-agents": {
     "source": "https://hrvoje.pavlinovic.com/blog.png",
     "title": "How I Structure Context for Coding Agents",
-    "src": "https://hrvoje.pavlinovic.com/social/articles/how-i-structure-context-for-coding-agents-3dd764e67b.png",
+    "src": "https://hrvoje.pavlinovic.com/social/articles/how-i-structure-context-for-coding-agents-778537bc02.png",
     "width": 1200,
     "height": 630,
     "mimeType": "image/png"
@@ -154,7 +162,7 @@
   "what-would-you-build-on-land-dalmatia": {
     "source": "https://hrvoje.pavlinovic.com/blog.png",
     "title": "What Would You Build on a Piece of Land in Dalmatia?",
-    "src": "https://hrvoje.pavlinovic.com/social/articles/what-would-you-build-on-land-dalmatia-b17948530e.png",
+    "src": "https://hrvoje.pavlinovic.com/social/articles/what-would-you-build-on-land-dalmatia-5957c808f5.png",
     "width": 1200,
     "height": 630,
     "mimeType": "image/png"
@@ -162,7 +170,7 @@
   "playgrnd-cache-query-optimization": {
     "source": "https://hrvoje.pavlinovic.com/blog.png",
     "title": "Making PLAYGRND Aggregates Fast Without Lying to Myself With Cache",
-    "src": "https://hrvoje.pavlinovic.com/social/articles/playgrnd-cache-query-optimization-fb0a287914.png",
+    "src": "https://hrvoje.pavlinovic.com/social/articles/playgrnd-cache-query-optimization-cf75de5d93.png",
     "width": 1200,
     "height": 630,
     "mimeType": "image/png"
@@ -170,7 +178,7 @@
   "playgrnd-whatsapp-auth-login-claims": {
     "source": "https://hrvoje.pavlinovic.com/blog.png",
     "title": "Why I Use WhatsApp for PLAYGRND Login and Claims",
-    "src": "https://hrvoje.pavlinovic.com/social/articles/playgrnd-whatsapp-auth-login-claims-524f3e1949.png",
+    "src": "https://hrvoje.pavlinovic.com/social/articles/playgrnd-whatsapp-auth-login-claims-3f7f648c1f.png",
     "width": 1200,
     "height": 630,
     "mimeType": "image/png"
@@ -178,7 +186,7 @@
   "playgrnd-building-faster-with-ai": {
     "source": "https://hrvoje.pavlinovic.com/blog.png",
     "title": "What PLAYGRND Is Teaching Me About Building Faster With AI",
-    "src": "https://hrvoje.pavlinovic.com/social/articles/playgrnd-building-faster-with-ai-0d0bc5ab65.png",
+    "src": "https://hrvoje.pavlinovic.com/social/articles/playgrnd-building-faster-with-ai-4a87844d58.png",
     "width": 1200,
     "height": 630,
     "mimeType": "image/png"
@@ -186,7 +194,7 @@
   "which-context-should-win": {
     "source": "https://hrvoje.pavlinovic.com/blog.png",
     "title": "Which Context Should Win?",
-    "src": "https://hrvoje.pavlinovic.com/social/articles/which-context-should-win-5ad643f690.png",
+    "src": "https://hrvoje.pavlinovic.com/social/articles/which-context-should-win-70f3287cd7.png",
     "width": 1200,
     "height": 630,
     "mimeType": "image/png"
@@ -194,7 +202,7 @@
   "memory-is-not-enforcement": {
     "source": "https://hrvoje.pavlinovic.com/blog.png",
     "title": "Memory Is Not Enforcement",
-    "src": "https://hrvoje.pavlinovic.com/social/articles/memory-is-not-enforcement-9b755b8ee7.png",
+    "src": "https://hrvoje.pavlinovic.com/social/articles/memory-is-not-enforcement-53c72f86ae.png",
     "width": 1200,
     "height": 630,
     "mimeType": "image/png"
@@ -202,7 +210,7 @@
   "ai-agent-problem-is-context": {
     "source": "https://hrvoje.pavlinovic.com/blog.png",
     "title": "The AI Agent Problem Is Not the Model. It Is the Context.",
-    "src": "https://hrvoje.pavlinovic.com/social/articles/ai-agent-problem-is-context-a63dc656ad.png",
+    "src": "https://hrvoje.pavlinovic.com/social/articles/ai-agent-problem-is-context-24969a421a.png",
     "width": 1200,
     "height": 630,
     "mimeType": "image/png"
@@ -234,7 +242,7 @@
   "behind-the-code-claude-sonnet-4-development-session": {
     "source": "https://hrvoje.pavlinovic.com/blog.png",
     "title": "Behind the Code: A Complete Development Session with Claude Sonnet 4",
-    "src": "https://hrvoje.pavlinovic.com/social/articles/behind-the-code-claude-sonnet-4-development-session-57f7d3a908.png",
+    "src": "https://hrvoje.pavlinovic.com/social/articles/behind-the-code-claude-sonnet-4-development-session-ee4f446075.png",
     "width": 1200,
     "height": 630,
     "mimeType": "image/png"
@@ -242,7 +250,7 @@
   "building-modern-web-experience-fresh-ai": {
     "source": "https://hrvoje.pavlinovic.com/blog.png",
     "title": "Building a Modern Web Experience with Fresh and AI",
-    "src": "https://hrvoje.pavlinovic.com/social/articles/building-modern-web-experience-fresh-ai-b47ccfae56.png",
+    "src": "https://hrvoje.pavlinovic.com/social/articles/building-modern-web-experience-fresh-ai-492bdd4fd0.png",
     "width": 1200,
     "height": 630,
     "mimeType": "image/png"

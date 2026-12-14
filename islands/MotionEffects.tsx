@@ -1,22 +1,22 @@
+import { trackEvent } from "../utils/track.ts";
 import { useEffect } from "preact/hooks";
 
 export default function MotionEffects() {
   useEffect(() => {
     const cleanups: Array<() => void> = [];
-    const currentPath = globalThis.location.pathname.replace(/\/$/, "") || "/";
-
-    document.querySelectorAll<HTMLAnchorElement>("[data-nav-link]").forEach(
-      (link) => {
-        const linkPath = new URL(link.href, globalThis.location.origin).pathname
-          .replace(/\/$/, "") || "/";
-        if (
-          linkPath === currentPath ||
-          (linkPath !== "/" && currentPath.startsWith(`${linkPath}/`))
-        ) {
-          link.setAttribute("aria-current", "page");
-        }
-      },
+    const headerLinks = document.querySelectorAll<HTMLAnchorElement>(
+      ".site-header a",
     );
+    headerLinks.forEach((link) => {
+      const track = () =>
+        trackEvent({
+          type: "click",
+          clickType: link.dataset.internal ? "menu" : "link",
+          target: link.dataset.track ?? link.getAttribute("href") ?? "home",
+        });
+      link.addEventListener("click", track);
+      cleanups.push(() => link.removeEventListener("click", track));
+    });
 
     const reducedMotion = globalThis.matchMedia(
       "(prefers-reduced-motion: reduce)",

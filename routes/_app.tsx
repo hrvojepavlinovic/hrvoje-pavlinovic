@@ -6,7 +6,7 @@ import MotionEffects from "../islands/MotionEffects.tsx";
 
 const SITE_TITLE = "Hrvoje Pavlinovic";
 const SITE_URL = "https://hrvoje.pavlinovic.com";
-const STYLESHEET_URL = "/styles.css?v=20261022-footer-frame";
+const STYLESHEET_URL = "/styles.css?v=20261214-ink";
 
 const deriveDefaultTitle = (pathname: string) => {
   if (pathname === "/" || pathname === "") return SITE_TITLE;
@@ -114,22 +114,38 @@ export default function App({ Component, url }: PageProps) {
         )}
 
         {/* Always include icons and style resources regardless of route */}
-        <link rel="icon" href="/favicon.ico" />
+        <link rel="icon" href="/hp.svg" type="image/svg+xml" />
         <link
           rel="apple-touch-icon"
           sizes="180x180"
-          href="/apple-touch-icon.png"
+          href="/hp-180.png"
         />
-        <link rel="manifest" href="/site.webmanifest" />
-        <meta name="theme-color" content="#191d21" />
+        <link rel="manifest" href="/site.webmanifest?v=20261214" />
+        <meta
+          name="theme-color"
+          content="#fafaf8"
+          media="(prefers-color-scheme: light)"
+        />
+        <meta
+          name="theme-color"
+          content="#141519"
+          media="(prefers-color-scheme: dark)"
+        />
 
         {/* Preload and Resource Hints */}
+        <link
+          rel="preload"
+          href="/fonts/manrope-latin-wght-normal.woff2"
+          as="font"
+          type="font/woff2"
+          crossOrigin="anonymous"
+        />
         <link rel="preload" href={STYLESHEET_URL} as="style" />
         <link rel="stylesheet" href={STYLESHEET_URL} />
-        <link rel="stylesheet" href="/footer-20261022-v2.css" />
+        <link rel="stylesheet" href="/footer-20261022-v2.css?v=20261214" />
 
         {/* Databuddy Analytics - Only in production */}
-        {url.hostname !== "localhost" && (
+        {url.hostname === "hrvoje.pavlinovic.com" && (
           <script
             src="https://cdn.databuddy.cc/databuddy.js"
             data-client-id="M-4ShisWAZcWCPjl6j3u-"

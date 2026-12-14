@@ -1,3 +1,8 @@
+import {
+  currentPage,
+  navigation,
+  navigationHref,
+} from "../utils/navigation.ts";
 import { useSignal } from "@preact/signals";
 import { useEffect, useRef } from "preact/hooks";
 
@@ -104,24 +109,18 @@ export default function MobileMenu({ pathname }: { pathname: string }) {
             </button>
           </div>
           <nav aria-label="Main navigation" class="mobile-menu-links">
-            {["about", "cv", "projects", "blog"].map((name) => {
-              const href = `/${name}`;
-              return (
-                <a
-                  key={href}
-                  href={href}
-                  class="mobile-nav-link"
-                  data-internal="true"
-                  aria-current={pathname === href ||
-                      pathname.startsWith(`${href}/`)
-                    ? "page"
-                    : undefined}
-                  onClick={() => dialog.current?.close()}
-                >
-                  {name}
-                </a>
-              );
-            })}
+            {navigation.map(({ href, label }) => (
+              <a
+                key={href}
+                href={navigationHref(pathname, href)}
+                class="mobile-nav-link"
+                data-internal="true"
+                aria-current={currentPage(pathname, href)}
+                onClick={() => dialog.current?.close()}
+              >
+                {label}
+              </a>
+            ))}
           </nav>
         </div>
       </dialog>

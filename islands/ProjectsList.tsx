@@ -76,7 +76,9 @@ export default function ProjectsList({ projects }: ProjectsListProps) {
             {project.screenshot && (
               <a
                 href={`/projects/${project.id}`}
-                class="project-media"
+                class={project.prototype
+                  ? "project-media project-prototype"
+                  : "project-media"}
                 onClick={() => tracked(`${project.id}-preview`)}
                 aria-label={`${project.name} case study`}
               >
@@ -90,6 +92,11 @@ export default function ProjectsList({ projects }: ProjectsListProps) {
                   loading={project.id === "playgrnd" ? "eager" : "lazy"}
                   decoding="async"
                 />
+                {project.prototype && (
+                  <span>
+                    {project.prototype.title} · Design preview<ProjectArrow />
+                  </span>
+                )}
               </a>
             )}
           </article>

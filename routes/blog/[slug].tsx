@@ -78,7 +78,7 @@ export default function BlogPost({ data }: PageProps<BlogPostData>) {
     <>
       <Head>
         <title>{pageTitle}</title>
-        <link rel="stylesheet" href="/blog-20261019-v6.css" />
+        <link rel="stylesheet" href="/blog-20261019-v6.css?v=20261214" />
         {article.slug === "how-we-make-playgrnd-videos-ballr-follow-cam" && (
           <link rel="stylesheet" href="/video-flow-20261110-v2.css" />
         )}

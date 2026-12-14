@@ -1,0 +1,33 @@
+{
+  "static/images/hrvoje-ink*.webp": {
+    "source": "static/pfpt.png",
+    "method": "ImageGen portrait illustration. Separate prompt records accompany both sizes."
+  },
+  "static/images/playgrnd-2030.webp": {
+    "source": "PLAYGRND 2030 prototype, assets/hero.webp",
+    "method": "Original number 10 illustration reused in the feature and social cover."
+  },
+  "static/projects/playgrnd-2030.svg": {
+    "source": "PLAYGRND 2030 prototype, assets/mark.svg"
+  },
+  "static/projects/playgrnd-2030-*.webp": {
+    "source": "PLAYGRND 2030 design previews",
+    "desktop": "snimke/desktop.png",
+    "desktop-small": "snimke/desktop.png",
+    "mobile": "snimke/mobilni-web.png",
+    "ios": "snimke/ios.png",
+    "method": "Scaled WebP exports. Example scores and player activity."
+  },
+  "static/hp-*.png": {
+    "source": "static/hp.svg",
+    "generator": "scripts/generate-social-images.mjs"
+  },
+  "static/social/*-20261214.png": {
+    "source": "Page titles, portfolio portraits and product previews. The PLAYGRND cover uses the prototype hero and mark with Barlow Condensed and Rubik.",
+    "generator": "scripts/generate-social-images.mjs"
+  },
+  "static/social/articles/*-*.png": {
+    "source": "Article titles from data/blog.json. See data/article-social-images.json for the active version of each cover.",
+    "generator": "scripts/generate-article-social-images.mjs"
+  }
+}

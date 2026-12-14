@@ -1,5 +1,5 @@
 export const socialImageUrl = (page: string) =>
-  `https://hrvoje.pavlinovic.com/social/${page}-20261016.png`;
+  `https://hrvoje.pavlinovic.com/social/${page}-20261214.png`;
 
 export default function SocialImage(
   {

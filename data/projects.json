@@ -5,8 +5,8 @@
       "id": "playgrnd",
       "name": "PLAYGRND",
       "url": "https://playgrnd.app",
-      "description": "Fixtures, results and player histories for local leagues. Football is our main sport, and PLAYGRND now covers basketball too.",
-      "image": "/projects/playgrnd-mark.png",
+      "description": "League tables, player histories and match video for local sport. We started in football and now cover basketball too.",
+      "image": "/projects/playgrnd-2030.svg",
       "imageAlt": "PLAYGRND brand mark",
       "highlights": [
         "Competition management, player profiles, community features and pick-up games",
@@ -23,10 +23,9 @@
       ],
       "status": "live",
       "featured": true,
-      "accent": "orange",
       "caseStudy": {
         "eyebrow": "Founder-built product case study",
-        "intro": "I play football and care about what gets remembered after a season ends. With PLAYGRND, players can look up old results and their own record across teams. The project grew out of local football and now includes basketball.",
+        "intro": "I started PLAYGRND in Split to give local players a record of every season. Today an organiser can log a goal, a player can find the video from the match sheet and their history follows them when they change teams.",
         "role": "Founder · product, engineering and operations",
         "period": "2025 - Present",
         "stage": "Live product, active development",
@@ -87,7 +86,7 @@
           "WhatsApp sign-in, profile claims and reviewed changes to official records",
           "A Go/PostgreSQL backend, Redis read snapshots and production tooling for releases, health checks and backups"
         ],
-        "next": "When an organiser changes a result, the table and player records need to agree with it. Keeping the original match record lets us check both.",
+        "next": "We film local football in Split and link the footage to individual goals. Next I want to offer organisers coverage for a whole season, with a place for local sponsors in the broadcast.",
         "related": [
           {
             "label": "The product pitch",
@@ -129,18 +128,38 @@
             }
           ]
         },
-        "nextTitle": "Keeping the record straight"
+        "nextTitle": "Filming a full season"
       },
       "statusLabel": "Live · active development",
       "kind": "product",
       "contribution": "I develop PLAYGRND, help organisers get their leagues online and look after the budget.",
       "screenshot": {
-        "src": "/projects/playgrnd-desktop-20261014-2880.webp",
-        "alt": "PLAYGRND homepage with competitions, the community feed and player statistics",
-        "width": 2880,
-        "height": 1800,
-        "caption": "The live public app brings competitions, player activity and statistics together.",
-        "srcSet": "/projects/playgrnd-desktop-20261014-1440.webp 1440w, /projects/playgrnd-desktop-20261014-2880.webp 2880w"
+        "src": "/projects/playgrnd-2030-desktop.webp",
+        "alt": "The PLAYGRND desktop prototype with a match replay, scores, local highlights and an invitation to play in Split",
+        "width": 2160,
+        "height": 1463,
+        "caption": "Desktop",
+        "srcSet": "/projects/playgrnd-2030-desktop-small.webp 1360w, /projects/playgrnd-2030-desktop.webp 2160w"
+      },
+      "prototype": {
+        "title": "PLAYGRND 2030",
+        "note": "The scores and player activity in these design previews are examples.",
+        "screens": [
+          {
+            "src": "/projects/playgrnd-2030-mobile.webp",
+            "alt": "Mobile web view of the same match with a row of scores and a five-a-side invitation",
+            "width": 720,
+            "height": 1561,
+            "caption": "Mobile web"
+          },
+          {
+            "src": "/projects/playgrnd-2030-ios.webp",
+            "alt": "iOS view with a full-width replay, local highlights and a shortcut to start a game",
+            "width": 720,
+            "height": 1566,
+            "caption": "iOS"
+          }
+        ]
       }
     },
     {

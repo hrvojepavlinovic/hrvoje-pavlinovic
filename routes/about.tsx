@@ -36,7 +36,7 @@ export default function About({ data }: PageProps<AboutRouteData>) {
   return (
     <>
       <Head>
-        <link rel="stylesheet" href="/profile-20261016-v2.css" />
+        <link rel="stylesheet" href="/profile-20261016-v2.css?v=20261214" />
         <link
           rel="preload"
           href="/fonts/source-sans-3-latin-wght-normal.woff2"
@@ -107,7 +107,8 @@ export default function About({ data }: PageProps<AboutRouteData>) {
               "alternateName": "@0xhp10",
               "description":
                 "How Hrvoje Pavlinović got started in software, what he works on at Tilt and HILLS Lab, and where local football fits in.",
-              "image": "https://hrvoje.pavlinovic.com/pfptbs.png",
+              "image":
+                "https://hrvoje.pavlinovic.com/images/hrvoje-ink-small.webp",
               "url": "https://hrvoje.pavlinovic.com",
               "sameAs": [
                 "https://twitter.com/0xhp10",

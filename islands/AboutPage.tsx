@@ -61,7 +61,7 @@ export default function AboutPage({ data, memoatoStats }: AboutPageProps) {
           </div>
           <img
             class="about-portrait"
-            src="/pfptbs.png"
+            src="/images/hrvoje-ink-small.webp"
             alt="Hrvoje Pavlinovic"
             width="512"
             height="512"

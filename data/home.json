@@ -1,12 +1,13 @@
 {
   "name": "Hrvoje Pavlinovic",
-  "title": "Hrvoje Pavlinović",
+  "title": "Hrvoje\nPavlinović",
   "avatar": {
-    "src": "/pfptbs-avatar.png",
-    "alt": "Hrvoje Pavlinovic"
+    "src": "/images/hrvoje-ink.webp",
+    "small": "/images/hrvoje-ink-small.webp",
+    "alt": "Hrvoje Pavlinović"
   },
   "heroParagraphs": [
-    "I'm an engineer at {{TILT_URL}}, where our small team moves fast. I live in Split with my family and play football when I can."
+    "In 13+ years, I've built telemetry for Rimac hypercars and scaled an ad platform to 1.7B monthly impressions at peak."
   ],
   "socialLinks": [
     {
@@ -36,45 +37,87 @@
   ],
   "ctaLinks": [
     {
-      "label": "Email me",
+      "label": "Get in touch",
       "href": "mailto:hrvoje@pavlinovic.com",
       "trackingTarget": "email",
       "variant": "primary"
     },
     {
-      "label": "View my CV",
+      "label": "View CV",
       "href": "/cv",
       "trackingTarget": "resume",
       "variant": "secondary"
-    },
-    {
-      "label": "See selected work",
-      "href": "#selected-work",
-      "trackingTarget": "home-selected-work",
-      "variant": "secondary"
     }
   ],
-  "selectedWork": [
+  "personalNote": "I live in Split with my family. I'm a dad of two, play football and squeeze in a game of padel when I can.",
+  "role": "Senior backend engineer at {{TILT_URL}}.\nFounder of {{PLAYGRND}}.",
+  "metaTitle": "Hrvoje Pavlinović | Senior Backend Engineer & PLAYGRND Founder",
+  "description": "I build live auctions and payments at Tilt and founded PLAYGRND for local sport. Explore my work, read team references or see the investor pitch.",
+  "location": "Split, Croatia",
+  "teams": [
     {
-      "name": "PLAYGRND",
-      "description": "Schedules, results and player histories for local leagues. PLAYGRND started with football and now covers basketball too.",
-      "detail": "Football and basketball",
-      "href": "/projects/playgrnd",
-      "image": "/projects/playgrnd-home-20261016.webp",
-      "imageAlt": "PLAYGRND football competitions, match results and player statistics",
-      "width": 1280,
-      "height": 800
+      "id": "tilt",
+      "company": "Tilt",
+      "headline": "Live auctions, payments and shipping",
+      "detail": "I work on what happens after the winning bid. Our services collect payment, update inventory and get a shipping label into the seller's hands. I integrated Stripe, Shippo, Royal Mail and InPost."
     },
     {
-      "name": "Memoato",
-      "description": "Memoato lets me keep a record of my day from a conversation I'm already having. My assistant saves the details through MCP, so I don't have to open a separate app.",
-      "detail": "Personal memory · MCP",
-      "href": "/projects/memoato",
-      "image": "/projects/memoato-home-20261016.webp",
-      "imageAlt": "Memoato homepage showing natural-language capture and remembered details",
-      "width": 1440,
-      "height": 900
+      "id": "rimac",
+      "company": "Rimac Automobili",
+      "headline": "Telemetry for hypercars",
+      "detail": "I built services that streamed vehicle data to engineers and sent software updates back to the cars. Part of the job was designing how to roll an update back."
+    },
+    {
+      "id": "reneverse",
+      "company": "ReneVerse",
+      "headline": "1.7 billion ad impressions in a peak month",
+      "detail": "I designed the AWS backend that processed in-game ad events for real-time targeting. I also led the Unity and Unreal Engine integrations."
+    },
+    {
+      "id": "povio",
+      "company": "Povio",
+      "headline": "Clinical trial scheduling",
+      "detail": "At Clariness, I connected Twilio to the tools call agents used to schedule patients. I worked through the time zone problems that surfaced when those calls crossed borders."
+    },
+    {
+      "id": "profico",
+      "company": "Profico",
+      "headline": "One real estate platform, multiple agencies",
+      "detail": "I brought several agencies' listing APIs into one platform and mentored junior engineers through implementation and code review."
+    },
+    {
+      "id": "ericsson",
+      "company": "Ericsson Nikola Tesla",
+      "headline": "A common language for testing",
+      "detail": "I designed a schema that let teams describe tests independently of their framework and presented it to SoftBank."
     }
   ],
-  "personalNote": "I'm a dad of two. Outside work there's the school run, football, and the occasional game of padel."
+  "memoato": {
+    "name": "Memoato",
+    "description": "Memoato lets me keep a record of my day from a conversation I'm already having. My assistant saves the details through MCP, so I don't have to open a separate app.",
+    "detail": "Personal memory · MCP",
+    "href": "/projects/memoato",
+    "image": "/projects/memoato-home-20261016.webp",
+    "imageAlt": "Memoato homepage showing natural-language capture and remembered details",
+    "width": 1440,
+    "height": 900
+  },
+  "contact": "I work remotely from Croatia. If you're building a startup, tell me about the hardest engineering problem on your team.",
+  "feature": {
+    "name": "PLAYGRND",
+    "intro": "I built PLAYGRND for local footballers like me. Pick a goal on a match sheet and jump straight to the replay.",
+    "business": "We film games in Split. I want to cover a full season for each league, with local sponsors in the broadcast.",
+    "image": "/images/playgrnd-2030.webp",
+    "match": "https://playgrnd.app/matches/1c82b121-b82f-5fce-8112-fd40784ac21d",
+    "goal": "https://www.youtube.com/watch?v=U9kX82yHnSk&t=2790",
+    "goalLabel": "Watch Budić's 4–5 goal",
+    "pitch": "https://pitch.playgrnd.app/en/investor/",
+    "email": "mailto:hrvoje@pavlinovic.com?subject=Investing%20in%20PLAYGRND",
+    "stats": "https://playgrnd.app/stats",
+    "asOf": "2026-12-14",
+    "matches": 10224,
+    "players": 9255,
+    "views": 565635,
+    "viewMonth": "November 2026"
+  }
 }

@@ -28,7 +28,7 @@ export default function Projects({ data }: PageProps<ProjectsData>) {
     <>
       <Head>
         <title>Projects — Hrvoje Pavlinovic</title>
-        <link rel="stylesheet" href="/projects-20261016.css" />
+        <link rel="stylesheet" href="/projects-20261016.css?v=20261214" />
         <link
           rel="preload"
           href="/fonts/source-sans-3-latin-wght-normal.woff2"

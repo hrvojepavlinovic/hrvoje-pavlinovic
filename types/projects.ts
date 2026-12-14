@@ -55,6 +55,11 @@ export interface Project {
   image?: string;
   imageAlt?: string;
   screenshot?: ProjectMedia;
+  prototype?: {
+    title: string;
+    note: string;
+    screens: ProjectMedia[];
+  };
   caseStudy?: ProjectCaseStudy;
 }
 
