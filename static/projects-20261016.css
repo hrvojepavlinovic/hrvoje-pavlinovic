@@ -262,7 +262,8 @@
 .project-prototype img {
   aspect-ratio: auto;
 }
-.project-prototype span, .project-screens span {
+.project-prototype span,
+.project-screens span {
   display: flex;
   align-items: center;
   gap: 0.3rem;
@@ -293,7 +294,8 @@
 .project-screens svg {
   width: 1rem;
 }
-.project-screens a:hover span, .project-prototype:hover span {
+.project-screens a:hover span,
+.project-prototype:hover span {
   color: var(--accent);
 }
 .project-case-split {

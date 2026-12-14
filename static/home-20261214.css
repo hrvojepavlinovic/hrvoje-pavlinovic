@@ -104,14 +104,17 @@
 .home-role a:hover {
   text-decoration: underline;
 }
-.home-actions, .feature-actions {
+.home-actions,
+.feature-actions {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 0.875rem;
   margin-top: 1.9rem;
 }
-.home-button, .home-link, .feature-sources a {
+.home-button,
+.home-link,
+.feature-sources a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -144,7 +147,8 @@
 .home-button.secondary:hover {
   border-color: var(--ink);
 }
-.home-link:hover, .feature-sources a:hover {
+.home-link:hover,
+.feature-sources a:hover {
   color: var(--accent);
 }
 .home-location {
@@ -174,7 +178,8 @@
   opacity: 0.8;
   transition: opacity 180ms ease;
 }
-.home-teams a:hover, .home-teams a:focus-visible {
+.home-teams a:hover,
+.home-teams a:focus-visible {
   opacity: 1;
 }
 .home-teams img {
@@ -184,7 +189,8 @@
   object-fit: contain;
   filter: brightness(0);
 }
-.home-teams img[src*="povio"], .home-teams img[src*="ericsson"] {
+.home-teams img[src*="povio"],
+.home-teams img[src*="ericsson"] {
   height: clamp(1.5rem, 2.3vw, 2rem);
 }
 .home-teams img[src*="reneverse"] {
@@ -208,7 +214,8 @@
   color: white;
   background: #0c100e;
 }
-.feature-field, .feature-photo::before {
+.feature-field,
+.feature-photo::before {
   position: absolute;
   z-index: -2;
   inset: 0;
@@ -585,7 +592,9 @@
   .home-intro {
     padding-top: 6.25rem;
   }
-  .home-personal, .home-project, .home-team {
+  .home-personal,
+  .home-project,
+  .home-team {
     grid-template-columns: minmax(0, 1fr);
     gap: 2rem;
   }
@@ -618,7 +627,8 @@
     justify-content: start;
     gap: 0;
   }
-  .feature-field, .feature-replay {
+  .feature-field,
+  .feature-replay {
     grid-area: 1 / 1;
   }
   .feature-field {

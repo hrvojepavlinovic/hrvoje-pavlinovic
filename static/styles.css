@@ -167,7 +167,10 @@ button {
   justify-content: space-between;
   gap: 1rem;
 }
-.site-brand, .site-nav-link, .site-socials a, .chrome-button {
+.site-brand,
+.site-nav-link,
+.site-socials a,
+.chrome-button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -196,11 +199,13 @@ button {
   align-items: center;
   gap: clamp(1.05rem, 2.4vw, 2.25rem);
 }
-.site-tools, .site-socials {
+.site-tools,
+.site-socials {
   display: flex;
   align-items: center;
 }
-.site-socials a, .chrome-button {
+.site-socials a,
+.chrome-button {
   width: 2.75rem;
   flex: none;
 }
