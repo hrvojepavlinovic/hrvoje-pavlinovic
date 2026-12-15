@@ -1,5 +1,5 @@
 {
-  "description": "My projects from HILLS Lab, including PLAYGRND for local football and basketball, and Memoato for personal memory.",
+  "description": "My projects from HILLS Lab, including PLAYGRND for local football and basketball, and Memoato for personal notes across AI chats.",
   "projects": [
     {
       "id": "playgrnd",
@@ -166,16 +166,18 @@
       "id": "memoato",
       "name": "Memoato",
       "url": "https://memoato.com",
-      "description": "A personal memory that picks up details from the conversations you already have with your AI assistant.",
+      "description": "Save a note in one AI chat and find it in another, with the original words and date.",
       "highlights": [
-        "Original notes saved before structured facts are extracted",
-        "Reviewable details and corrections linked back to the source",
-        "Web capture and scoped API/MCP access for connected tools"
+        "One setup prompt for Codex and compatible MCP clients",
+        "A shared record for chat and the web app, with dated originals and reviewable facts",
+        "Browser approval and revocable access for each connected tool"
       ],
       "technologies": [
         "Wasp",
         "React",
-        "Postgres",
+        "PostgreSQL",
+        "MCP",
+        "OAuth",
         "Hetzner"
       ],
       "status": "live",
@@ -183,16 +185,16 @@
       "accent": "emerald",
       "caseStudy": {
         "eyebrow": "Personal software case study",
-        "intro": "I wanted to keep a record of everyday life without keeping up with another app. Through MCP, my assistant can save something I mention in a conversation. Memoato keeps my original words so I can look it up later.",
+        "intro": "I might save a recommendation in one conversation and need it in another, months later. I built Memoato so I can ask a different assistant what I wrote and check the answer against the original.",
         "role": "Founder and hands-on engineer",
         "period": "2025 - Present",
-        "stage": "Live · development paused",
-        "challenge": "Most tracking tools make the user choose a category, form, unit, and exact structure before recording anything. That friction is especially expensive on busy days, which are often the days worth remembering. Memoato has to accept imperfect input quickly while keeping the raw record, derived facts, privacy choices, and later corrections understandable.",
+        "stage": "Live",
+        "challenge": "A chat transcript ties a detail to the tool where I mentioned it. I wanted to choose what an assistant could remember, find it from another tool and see the evidence behind the answer.",
         "productLoop": [
-          "Capture a short natural-language note from the web app, an MCP client, or another trusted integration.",
-          "Store the raw entry first, then extract structured facts with deterministic rules and a scoped AI fallback.",
-          "Match confident facts to existing categories, keep uncertain material visible, and avoid silently inventing history.",
-          "Turn accumulated entries into timelines, progress views, and useful recall without making dashboards the primary input model."
+          "Copy the setup prompt into Codex or a compatible MCP client. Sign in and review the permissions in Memoato.",
+          "Tell the assistant what to save. You can also type or dictate a note in the web app, review the transcript and save it without connecting an assistant.",
+          "Memoato saves the original first. You can review or correct the facts it extracts without changing the note.",
+          "Ask a question in another connected chat and check the answer against the original note and date."
         ],
         "architecture": [
           {
@@ -208,8 +210,8 @@
             "value": "Raw-first API pipeline with deterministic parsing, optional model fallback, and asynchronous processing"
           },
           {
-            "label": "Integrations",
-            "value": "Revocable, hashed API keys scoped to raw-entry writes, plus a private MCP bridge"
+            "label": "Remote MCP",
+            "value": "Streamable HTTP with OAuth, PKCE and browser consent. Clients that support custom headers can also use scoped API keys."
           },
           {
             "label": "Operations",
@@ -230,19 +232,27 @@
             "text": "Goals, charts, and category pages remain useful, but capture starts with the user's words rather than requiring the user to navigate the data model."
           },
           {
-            "title": "Narrow integration access",
-            "text": "MCP and automation tokens can write raw entries without receiving broad account access, and every key can be revoked or expired."
+            "title": "A separate grant for each client",
+            "text": "A tool can save notes, search them or do both, depending on its permissions. I can revoke one connection without disconnecting the others."
           }
         ],
         "delivered": [
           "Natural-language quick logging with raw-entry preservation and asynchronous fact processing",
           "Timeline, category, goal, chart, ordering, and human-readable daily summary views",
           "Deterministic parsing plus optional AI-assisted extraction with unmatched notes retained",
-          "Scoped API keys and MCP ingestion for low-friction logging from trusted tools",
+          "A shared setup prompt, five personal MCP tools, rotating credentials and individual connection controls",
           "Authentication, PWA support and a self-hosted production deployment"
         ],
-        "next": "Memoato is live. I'm not actively developing it at the moment.",
+        "next": "Connect your client, then ask it to remember a seat preference. Open a new conversation and ask which seat you prefer. You can revoke the connection in your profile.",
         "related": [
+          {
+            "label": "Get the setup prompt",
+            "href": "https://memoato.com/#setup"
+          },
+          {
+            "label": "Write a note in the web app",
+            "href": "https://app.memoato.com/"
+          },
           {
             "label": "What reliable context actually requires",
             "href": "/blog/reliable-context-for-ai-assisted-teams"
@@ -252,18 +262,23 @@
             "href": "https://github.com/hrvojepavlinovic/trustworthy-agent-memory"
           }
         ],
-        "loopTitle": "Capture, review and return to the source.",
-        "nextTitle": "Project status"
+        "loopTitle": "From a saved note to a new conversation",
+        "nextTitle": "Try it"
       },
-      "statusLabel": "Live · development paused",
+      "statusLabel": "Live",
       "kind": "product",
-      "contribution": "I built an MCP connection so my assistant can save a note about my day without sending me to another app.",
+      "contribution": "I built the remote MCP server, the consent flow and a web app where you can write, review and search the same notes.",
       "screenshot": {
-        "src": "/projects/memoato-20261016.webp",
-        "alt": "Memoato public homepage showing a preserved note and the context remembered from it",
+        "src": "/projects/memoato-20261215.webp",
+        "mobile": {
+          "src": "/projects/memoato-mobile-20261215.webp",
+          "width": 786,
+          "height": 1704
+        },
+        "alt": "Memoato homepage with the setup prompt and a conversation about a café in Vis",
         "width": 1280,
         "height": 800,
-        "caption": "The public website introduces capture through an original note and the details remembered from it."
+        "caption": "In the example, a question about a café in Vis brings back its name, a detail about the lemon cake and the note from June 12."
       }
     },
     {

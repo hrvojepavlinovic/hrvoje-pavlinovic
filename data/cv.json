@@ -309,13 +309,13 @@
     {
       "name": "Memoato",
       "url": "https://memoato.com",
-      "description": "Personal memory connected to AI assistants through MCP. It saves details from everyday conversations without a separate logging routine.",
+      "description": "Personal memory across AI chats. Built the remote MCP server, browser consent and web capture so people can save a note in one tool and verify it in another.",
       "technologies": [
         "Wasp",
-        "Postgres",
-        "Redis",
-        "AI",
-        "Stripe"
+        "React",
+        "PostgreSQL",
+        "MCP",
+        "OAuth"
       ]
     },
     {
