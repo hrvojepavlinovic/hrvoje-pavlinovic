@@ -155,16 +155,26 @@ export default function ProjectPage({ data: project }: PageProps<Project>) {
             )
             : (
               <figure class="project-case-image">
-                <img
-                  src={project.screenshot.src}
-                  srcSet={project.screenshot.srcSet}
-                  sizes="(max-width: 1152px) calc(100vw - 4rem), 1024px"
-                  alt={project.screenshot.alt}
-                  width={project.screenshot.width}
-                  height={project.screenshot.height}
-                  loading="eager"
-                  decoding="async"
-                />
+                <picture>
+                  {project.screenshot.mobile && (
+                    <source
+                      media="(max-width: 520px)"
+                      srcSet={project.screenshot.mobile.src}
+                      width={project.screenshot.mobile.width}
+                      height={project.screenshot.mobile.height}
+                    />
+                  )}
+                  <img
+                    src={project.screenshot.src}
+                    srcSet={project.screenshot.srcSet}
+                    sizes="(max-width: 1152px) calc(100vw - 4rem), 1024px"
+                    alt={project.screenshot.alt}
+                    width={project.screenshot.width}
+                    height={project.screenshot.height}
+                    loading="eager"
+                    decoding="async"
+                  />
+                </picture>
                 <figcaption>{project.screenshot.caption}</figcaption>
               </figure>
             ))}

@@ -3,6 +3,7 @@ export type ProjectStatus = "early" | "development" | "live" | "sunsetted";
 export interface ProjectMedia {
   src: string;
   srcSet?: string;
+  mobile?: { src: string; width: number; height: number };
   alt: string;
   width: number;
   height: number;

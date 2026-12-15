@@ -1,5 +1,7 @@
 export const socialImageUrl = (page: string) =>
-  `https://hrvoje.pavlinovic.com/social/${page}-20261214.png`;
+  `https://hrvoje.pavlinovic.com/social/${page}-${
+    page === "project-memoato" ? "20261215" : "20261214"
+  }.png`;
 
 export default function SocialImage(
   {

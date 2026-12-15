@@ -218,7 +218,10 @@ for (const page of pages) {
       text([page.detail], 58, 597, 23, "#204cf4")
     }${art}<path d="M58 560H1142" stroke="#c3c6cb"/></g></svg>`;
   const png = new Resvg(svg).render().asPng();
-  const path = new URL(`${page.id}-20261214.png`, output);
+  const path = new URL(
+    `${page.id}-${page.id === "project-memoato" ? "20261215" : "20261214"}.png`,
+    output,
+  );
   await Deno.writeFile(path, png);
   console.log(`${page.id}: ${Math.round(png.length / 1024)} KiB`);
 }

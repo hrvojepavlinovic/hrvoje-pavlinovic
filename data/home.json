@@ -94,11 +94,11 @@
   ],
   "memoato": {
     "name": "Memoato",
-    "description": "Memoato lets me keep a record of my day from a conversation I'm already having. My assistant saves the details through MCP, so I don't have to open a separate app.",
-    "detail": "Personal memory · MCP",
+    "description": "I built Memoato so I can save a note in one AI chat and find it in another. I can check the original words and date, even after switching tools.",
+    "detail": "Memory across AI chats · MCP",
     "href": "/projects/memoato",
-    "image": "/projects/memoato-home-20261016.webp",
-    "imageAlt": "Memoato homepage showing natural-language capture and remembered details",
+    "image": "/projects/memoato-home-20261215.webp",
+    "imageAlt": "Memoato homepage with the setup prompt and a conversation about a café in Vis",
     "width": 1440,
     "height": 900
   },
