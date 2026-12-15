@@ -18,12 +18,27 @@
     "ios": "snimke/ios.png",
     "method": "Scaled WebP exports. Example scores and player activity."
   },
+  "static/projects/hills-lab*-20261215.webp": {
+    "source": "https://hills-lab.hr/",
+    "method": "English homepage captured in Chrome on 15 December 2026 at 1280×800 and 393×852. Desktop and mobile WebP exports."
+  },
+  "static/projects/hills-lab-mark-20261215.svg": {
+    "source": "https://hills-lab.hr/favicon.svg"
+  },
+  "static/projects/draft*-20261215.webp": {
+    "source": "https://draft.playgrnd.app/",
+    "method": "English homepage captured in Chrome on 15 December 2026 at 1280×800 and 393×852. The mobile WebP ends after the front three at 393×812."
+  },
   "static/hp-*.png": {
     "source": "static/hp.svg",
     "generator": "scripts/generate-social-images.mjs"
   },
   "static/social/*-20261214.png": {
     "source": "Page titles, portfolio portraits and product previews. The PLAYGRND cover uses the prototype hero and mark with Barlow Condensed and Rubik.",
+    "generator": "scripts/generate-social-images.mjs"
+  },
+  "static/social/*-20261215.png": {
+    "source": "Project descriptions and the latest desktop captures from data/projects.json.",
     "generator": "scripts/generate-social-images.mjs"
   },
   "static/social/articles/*-*.png": {

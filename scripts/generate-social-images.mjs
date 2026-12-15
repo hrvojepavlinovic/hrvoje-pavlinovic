@@ -1,6 +1,7 @@
 // Run with: deno run -A scripts/generate-social-images.mjs
 // Source Sans 3 is licensed under static/fonts/SourceSans3-OFL.txt.
 import home from "../data/home.json" with { type: "json" };
+import { socialImageFile } from "../utils/socialImages.ts";
 import { Resvg } from "npm:@resvg/resvg-js@2.6.2";
 import { Buffer } from "node:buffer";
 import { create } from "npm:fontkit@2.0.4";
@@ -99,7 +100,10 @@ const pages = [
   {
     id: "projects",
     title: ["Projects"],
-    subtitle: ["PLAYGRND, Memoato and PLAYGRND Draft."],
+    subtitle: [
+      "PLAYGRND, Memoato and PLAYGRND Draft",
+      "from HILLS Lab in Split.",
+    ],
     detail: "Hrvoje Pavlinović",
   },
   {
@@ -163,7 +167,7 @@ async function playgrndCover() {
   return new Resvg(svg).render().asPng();
 }
 await Deno.writeFile(
-  new URL("project-playgrnd-20261214.png", output),
+  new URL(socialImageFile("project-playgrnd"), output),
   await playgrndCover(),
 );
 
@@ -173,7 +177,9 @@ for (const project of projects) {
     id: `project-${project.id}`,
     title: wrap(project.name, 20),
     subtitle: wrap(project.description, project.screenshot ? 42 : 60),
-    detail: "A project by Hrvoje Pavlinović",
+    detail: project.kind === "studio"
+      ? "Hrvoje Pavlinović · Founder and engineer"
+      : "A project by Hrvoje Pavlinović",
     screenshot: project.screenshot?.src,
     project: true,
   });
@@ -218,10 +224,7 @@ for (const page of pages) {
       text([page.detail], 58, 597, 23, "#204cf4")
     }${art}<path d="M58 560H1142" stroke="#c3c6cb"/></g></svg>`;
   const png = new Resvg(svg).render().asPng();
-  const path = new URL(
-    `${page.id}-${page.id === "project-memoato" ? "20261215" : "20261214"}.png`,
-    output,
-  );
+  const path = new URL(socialImageFile(page.id), output);
   await Deno.writeFile(path, png);
   console.log(`${page.id}: ${Math.round(png.length / 1024)} KiB`);
 }

@@ -11,145 +11,114 @@ function tracked(target: string) {
 }
 
 export default function ProjectsList({ projects }: ProjectsListProps) {
-  const products = projects.filter((p) =>
-    p.status !== "sunsetted" && p.kind !== "studio"
-  );
-  const studios = projects.filter((p) => p.kind === "studio");
+  const active = projects.filter((p) => p.status !== "sunsetted");
   const archive = projects.filter((p) => p.status === "sunsetted");
 
   return (
     <>
       <section
         id="products"
-        aria-label="Active products"
+        aria-label="Products and studio"
         class="project-products"
       >
-        {products.map((project) => (
-          <article
-            key={project.id}
-            class="project-row"
-            id={project.id}
-            aria-labelledby={`${project.id}-title`}
-          >
-            <div class="project-row-copy">
-              <div class="project-name-row">
-                <h2 id={`${project.id}-title`}>
+        {active.map((project) => {
+          const studio = project.kind === "studio";
+          const titleId = studio
+            ? "project-studio-title"
+            : `${project.id}-title`;
+          return (
+            <article
+              key={project.id}
+              class="project-row"
+              id={studio ? "studio" : project.id}
+              aria-labelledby={titleId}
+            >
+              <div class="project-row-copy">
+                <div class="project-name-row">
+                  {studio && project.image && (
+                    <img
+                      src={project.image}
+                      alt=""
+                      width="40"
+                      height="40"
+                      loading="lazy"
+                    />
+                  )}
+                  <h2 id={titleId}>
+                    <a
+                      href={`/projects/${project.id}`}
+                      onClick={() => tracked(`${project.id}-details`)}
+                    >
+                      {project.name}
+                    </a>
+                  </h2>
+                  {!studio && (
+                    <span class="project-status">
+                      {project.statusLabel ?? projectStatus[project.status]}
+                    </span>
+                  )}
+                </div>
+                <p class="project-description">{project.description}</p>
+                <div class="project-contribution">
+                  <h3>My part</h3>
+                  <p>{project.contribution}</p>
+                </div>
+                <p class="project-stack">{project.technologies?.join(" · ")}</p>
+                <div class="project-actions">
                   <a
+                    class="project-primary"
                     href={`/projects/${project.id}`}
                     onClick={() => tracked(`${project.id}-details`)}
                   >
-                    {project.name}
+                    {studio ? "About the studio" : "Read the case study"}
+                    <ProjectArrow />
                   </a>
-                </h2>
-                <span class="project-status">
-                  {project.statusLabel ?? projectStatus[project.status]}
-                </span>
+                  {project.url && (
+                    <a
+                      class="project-link"
+                      href={project.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={() => tracked(`${project.id}-live`)}
+                    >
+                      {studio ? "Visit" : "Open"} {project.name}
+                      <ProjectArrow diagonal />
+                    </a>
+                  )}
+                </div>
               </div>
-              <p class="project-description">{project.description}</p>
-              <div class="project-contribution">
-                <h3>My part</h3>
-                <p>{project.contribution}</p>
-              </div>
-              <p class="project-stack">{project.technologies?.join(" · ")}</p>
-              <div class="project-actions">
+              {project.screenshot && (
                 <a
-                  class="project-primary"
                   href={`/projects/${project.id}`}
-                  onClick={() => tracked(`${project.id}-details`)}
+                  class={project.prototype
+                    ? "project-media project-prototype"
+                    : "project-media"}
+                  onClick={() => tracked(`${project.id}-preview`)}
+                  aria-label={studio
+                    ? `About ${project.name}`
+                    : `${project.name} case study`}
                 >
-                  Read the case study<ProjectArrow />
+                  <img
+                    src={project.screenshot.src}
+                    srcSet={project.screenshot.srcSet}
+                    sizes="(max-width: 740px) calc(100vw - 4rem), (max-width: 1152px) 52vw, 575px"
+                    alt={project.screenshot.alt}
+                    width={project.screenshot.width}
+                    height={project.screenshot.height}
+                    loading={project.id === "playgrnd" ? "eager" : "lazy"}
+                    decoding="async"
+                  />
+                  {project.prototype && (
+                    <span>
+                      {project.prototype.title} · Design preview<ProjectArrow />
+                    </span>
+                  )}
                 </a>
-                {project.url && (
-                  <a
-                    class="project-link"
-                    href={project.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={() => tracked(`${project.id}-live`)}
-                  >
-                    Open {project.name}
-                    <ProjectArrow diagonal />
-                  </a>
-                )}
-              </div>
-            </div>
-            {project.screenshot && (
-              <a
-                href={`/projects/${project.id}`}
-                class={project.prototype
-                  ? "project-media project-prototype"
-                  : "project-media"}
-                onClick={() => tracked(`${project.id}-preview`)}
-                aria-label={`${project.name} case study`}
-              >
-                <img
-                  src={project.screenshot.src}
-                  srcSet={project.screenshot.srcSet}
-                  sizes="(max-width: 740px) calc(100vw - 4rem), (max-width: 1152px) 52vw, 575px"
-                  alt={project.screenshot.alt}
-                  width={project.screenshot.width}
-                  height={project.screenshot.height}
-                  loading={project.id === "playgrnd" ? "eager" : "lazy"}
-                  decoding="async"
-                />
-                {project.prototype && (
-                  <span>
-                    {project.prototype.title} · Design preview<ProjectArrow />
-                  </span>
-                )}
-              </a>
-            )}
-          </article>
-        ))}
+              )}
+            </article>
+          );
+        })}
       </section>
-
-      {studios.map((studio) => (
-        <section
-          key={studio.id}
-          id="studio"
-          class="project-studio project-section"
-          aria-labelledby="project-studio-title"
-        >
-          <div>
-            <div class="project-studio-name">
-              {studio.image && (
-                <img
-                  src={studio.image}
-                  alt=""
-                  width="44"
-                  height="44"
-                  loading="lazy"
-                />
-              )}
-              <h2 id="project-studio-title">{studio.name}</h2>
-            </div>
-            <p>{studio.description}</p>
-          </div>
-          <div>
-            <p>{studio.contribution}</p>
-            <div class="project-actions">
-              {studio.url && (
-                <a
-                  class="project-link"
-                  href={studio.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  onClick={() => tracked("hills-lab-live")}
-                >
-                  Explore the studio<ProjectArrow diagonal />
-                </a>
-              )}
-              <a
-                class="project-link"
-                href={`/projects/${studio.id}`}
-                onClick={() => tracked("hills-lab-details")}
-              >
-                Background<ProjectArrow />
-              </a>
-            </div>
-          </div>
-        </section>
-      ))}
 
       {archive.length > 0 && (
         <section

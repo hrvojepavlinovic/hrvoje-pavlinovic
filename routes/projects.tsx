@@ -28,7 +28,7 @@ export default function Projects({ data }: PageProps<ProjectsData>) {
     <>
       <Head>
         <title>Projects — Hrvoje Pavlinovic</title>
-        <link rel="stylesheet" href="/projects-20261016.css?v=20261214" />
+        <link rel="stylesheet" href="/projects-20261016.css?v=20261215" />
         <link
           rel="preload"
           href="/fonts/source-sans-3-latin-wght-normal.woff2"
@@ -38,11 +38,11 @@ export default function Projects({ data }: PageProps<ProjectsData>) {
         />
         <meta
           name="description"
-          content="A small selection of products and side projects by Hrvoje Pavlinovic, led by PLAYGRND, Memoato, and PLAYGRND Draft."
+          content={data.description}
         />
         <meta
           name="keywords"
-          content="Hrvoje Pavlinovic projects, PLAYGRND, Memoato, PLAYGRND Draft, backend engineering, product engineering"
+          content="Hrvoje Pavlinovic projects, HILLS Lab, PLAYGRND, Memoato, PLAYGRND Draft, backend engineering, product engineering"
         />
         <meta name="author" content="Hrvoje Pavlinovic" />
         <meta name="robots" content="index, follow" />
@@ -60,7 +60,7 @@ export default function Projects({ data }: PageProps<ProjectsData>) {
         />
         <meta
           property="og:description"
-          content="A small selection of products and side projects by Hrvoje Pavlinovic, led by PLAYGRND, Memoato, and PLAYGRND Draft."
+          content={data.description}
         />
 
         <meta property="og:site_name" content="Hrvoje Pavlinovic" />
@@ -73,7 +73,7 @@ export default function Projects({ data }: PageProps<ProjectsData>) {
         />
         <meta
           name="twitter:description"
-          content="A small selection of products and side projects by Hrvoje Pavlinovic, led by PLAYGRND, Memoato, and PLAYGRND Draft."
+          content={data.description}
         />
 
         <SocialImage

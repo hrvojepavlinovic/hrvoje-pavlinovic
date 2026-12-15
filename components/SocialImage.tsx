@@ -1,7 +1,7 @@
+import { socialImageFile } from "../utils/socialImages.ts";
+
 export const socialImageUrl = (page: string) =>
-  `https://hrvoje.pavlinovic.com/social/${page}-${
-    page === "project-memoato" ? "20261215" : "20261214"
-  }.png`;
+  `https://hrvoje.pavlinovic.com/social/${socialImageFile(page)}`;
 
 export default function SocialImage(
   {

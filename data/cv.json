@@ -321,7 +321,7 @@
     {
       "name": "PLAYGRND Draft",
       "url": "https://draft.playgrnd.app",
-      "description": "Fast football draft game where users spin iconic national-team tournament squads, build a World XI, simulate a tournament, and share the result.",
+      "description": "I built a browser-based football game with a seeded tournament simulator, daily challenges and a Postgres leaderboard. Players can finish a tournament even if the API is offline.",
       "technologies": [
         "Next.js",
         "TypeScript",
@@ -344,12 +344,12 @@
     {
       "name": "HILLS Lab",
       "url": "https://hills-lab.hr",
-      "description": "The four-person engineering studio I founded in Split, building products and helping software teams with backends, delivery and production operations.",
+      "description": "I founded and run a four-person studio in Split. We build backends for clients, improve performance and automate manual work alongside our own products, PLAYGRND and Memoato.",
       "technologies": [
-        "Backend",
-        "Product",
-        "Infrastructure",
-        "AI Workflows"
+        "Backend engineering",
+        "Performance",
+        "Automation",
+        "Product development"
       ]
     }
   ],

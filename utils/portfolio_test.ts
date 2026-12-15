@@ -3,6 +3,7 @@ import home from "../data/home.json" with { type: "json" };
 import projects from "../data/projects.json" with { type: "json" };
 import cv from "../data/cv.json" with { type: "json" };
 import { currentPage, navigation, navigationHref } from "./navigation.ts";
+import { socialImageFile } from "./socialImages.ts";
 
 Deno.test("every recommendation has one work entry and a distinct anchor", () => {
   assertEquals(
@@ -56,6 +57,44 @@ Deno.test("the PLAYGRND case study identifies three distinct prototype screens",
     assert((await Deno.stat(file)).isFile);
   }
   assert(product.prototype.note.includes("examples"));
+});
+
+Deno.test("live projects have distinct desktop and phone captures", async () => {
+  const seen = new Set<string>();
+  for (const project of projects.projects) {
+    if (project.status !== "live" || project.prototype) continue;
+    const shot = project.screenshot;
+    assert(shot?.mobile && shot.alt && shot.caption, project.id);
+    assert(shot.width > shot.height && shot.mobile.height > shot.mobile.width);
+    for (const { src } of [shot, shot.mobile]) {
+      assert(!seen.has(src), src);
+      seen.add(src);
+      assert(
+        (await Deno.stat(new URL(`../static${src}`, import.meta.url))).size > 0,
+      );
+    }
+  }
+});
+
+Deno.test("the project index and every detail page have a 1200 by 630 cover", async () => {
+  const pages = [
+    "projects",
+    ...projects.projects.map((p) => `project-${p.id}`),
+  ];
+  for (const page of pages) {
+    const file = new URL(
+      `../static/social/${socialImageFile(page)}`,
+      import.meta.url,
+    );
+    const data = await Deno.readFile(file);
+    const header = new DataView(data.buffer, data.byteOffset, data.byteLength);
+    assertEquals(header.getUint32(0), 0x89504e47);
+    assertEquals(
+      [header.getUint32(16), header.getUint32(20)],
+      [1200, 630],
+      page,
+    );
+  }
 });
 
 Deno.test("the installable site uses icons with the advertised sizes", async () => {

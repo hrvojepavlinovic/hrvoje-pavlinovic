@@ -45,6 +45,7 @@ export interface Project {
   url?: string;
   description: string;
   highlights?: string[];
+  related?: ProjectCaseStudy["related"];
   technologies?: string[];
   status: ProjectStatus;
   statusLabel?: string;

@@ -180,21 +180,6 @@
   object-fit: cover;
   object-position: top;
 }
-.project-studio {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: 3rem;
-}
-.project-studio-name {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  margin-bottom: 1.25rem;
-}
-.project-studio p {
-  color: var(--ink-muted);
-  font-size: 1.1875rem;
-}
 .project-section-intro > p {
   margin-top: 1rem;
   max-width: 55ch;
@@ -442,10 +427,6 @@
   }
   .project-section {
     padding-block: 3rem;
-  }
-  .project-studio {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 1.5rem;
   }
   .project-archive-row {
     grid-template-columns: minmax(0, 1fr);

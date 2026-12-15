@@ -23,6 +23,29 @@ export const handler: Handlers<Project> = {
   },
 };
 
+function RelatedLinks({ links }: { links: Project["related"] }) {
+  if (!links?.length) return null;
+  return (
+    <div class="project-related">
+      {links.map((link) => (
+        <a
+          key={link.href}
+          class="project-link"
+          href={link.href}
+          {...(link.href.startsWith("https://")
+            ? { target: "_blank", rel: "noopener noreferrer" }
+            : {})}
+        >
+          {link.label}
+          <ProjectArrow
+            diagonal={link.href.startsWith("https://")}
+          />
+        </a>
+      ))}
+    </div>
+  );
+}
+
 export default function ProjectPage({ data: project }: PageProps<Project>) {
   const study = project.caseStudy;
   const title = `${project.name} | Hrvoje Pavlinović`;
@@ -34,7 +57,7 @@ export default function ProjectPage({ data: project }: PageProps<Project>) {
     <>
       <Head>
         <title>{title}</title>
-        <link rel="stylesheet" href="/projects-20261016.css?v=20261214" />
+        <link rel="stylesheet" href="/projects-20261016.css?v=20261215" />
         <link
           rel="preload"
           href="/fonts/source-sans-3-latin-wght-normal.woff2"
@@ -288,23 +311,7 @@ export default function ProjectPage({ data: project }: PageProps<Project>) {
                   </h2>
                   <div>
                     <p>{study.next}</p>
-                    <div class="project-related">
-                      {study.related.map((link) => (
-                        <a
-                          key={link.href}
-                          class="project-link"
-                          href={link.href}
-                          {...(link.href.startsWith("https://")
-                            ? { target: "_blank", rel: "noopener noreferrer" }
-                            : {})}
-                        >
-                          {link.label}
-                          <ProjectArrow
-                            diagonal={link.href.startsWith("https://")}
-                          />
-                        </a>
-                      ))}
-                    </div>
+                    <RelatedLinks links={study.related} />
                   </div>
                 </section>
               </>
@@ -317,9 +324,14 @@ export default function ProjectPage({ data: project }: PageProps<Project>) {
                 <h2 id="case-notes">
                   {isArchived ? "Project notes." : "The work."}
                 </h2>
-                <ul class="project-delivered">
-                  {project.highlights.map((item) => <li key={item}>{item}</li>)}
-                </ul>
+                <div>
+                  <ul class="project-delivered">
+                    {project.highlights.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                  <RelatedLinks links={project.related} />
+                </div>
               </section>
             )}
           <footer class="project-case-footer">
